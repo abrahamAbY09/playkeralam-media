@@ -1,5 +1,10 @@
 # ElevenLabs voice for the story reels
 
+**29 Nov 2026: from 1 Dec 2026 the daily reels are cartoon reels (automation/cartoon/CARTOON.md) voiced by one narrator,
+Sunaina ("Sunaina - Relatable Reels Creator", cast key `sunaina`, voice id `8VTILyp3oibFrXwPpZJQ`) with model
+`eleven_v4` (config voice.eleven.model; same price as v3, 1 credit per character, tags included). The steps below are the
+same; use the model and voice id that `voice_lines.py plan` prints. At most 480 new credits per reel (about 40 s).**
+
 Status (24 Nov 2026): **wired and working.** `config.json` → `voice.provider` is `"eleven"`, the cast's voices are set,
 `voice_lines.py` handles the budget, the cache and the download, and the first line (the sign-off) is in the cache.
 
@@ -56,7 +61,7 @@ commercial use; on a paid plan set `attribution` to "" and raise `monthlyCredits
    `fetch` (lines already paid).
 5. `creative_create_flow` with name `Play Keralam reel <date>` → FLOW.
 6. For each entry in `voice`, exactly one call:
-   `creative_generate_speech` {`prompt`: the entry's `prompt` exactly, `model_id`: "eleven_v3", `voice_id`: the
+   `creative_generate_speech` {`prompt`: the entry's `prompt` exactly, `model_id`: the model `plan` prints (eleven_v4), `voice_id`: the
    entry's `voiceId`, `generations_count`: 1, `flow_id`: FLOW}. Keep the returned `session_ids` and the
    `pending[0].generation_id` against the line's `n`. Never call it again for the same line, even if it errors.
 7. `creative_get_flow_run_status` {`flow_id`: FLOW, `session_ids`: all of them}; wait `poll_after_seconds` between

@@ -18,7 +18,7 @@
     "autoPublish": true
   },
   "daily": {
-    "run": "Fires every day at about 08:10 India time; makes one reel only on the dates in postDates, scheduled for 21:00 the same day",
+    "run": "Fires every day at about 08:10 India time; makes one reel on every posting day, scheduled for 21:00 the same day",
     "rule": "Abr, 23 Oct 2026: post on every Tuesday, Thursday, Saturday and Sunday; spread what Metricool's 20-a-month cap leaves evenly over Mondays, Wednesdays and Fridays through the month (plan_week.py calendar). Calendar made for Oct 2026 (from the 24th) to Jan 2027.",
     "time": "21:00",
     "postDates": {
@@ -53,52 +53,11 @@
         "2026-11-26",
         "2026-11-28",
         "2026-11-29"
-      ],
-      "2026-12": [
-        "2026-12-01",
-        "2026-12-03",
-        "2026-12-05",
-        "2026-12-06",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-15",
-        "2026-12-17",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-22",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-29",
-        "2026-12-31"
-      ],
-      "2027-01": [
-        "2027-01-02",
-        "2027-01-03",
-        "2027-01-05",
-        "2027-01-07",
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-10",
-        "2027-01-12",
-        "2027-01-14",
-        "2027-01-16",
-        "2027-01-17",
-        "2027-01-19",
-        "2027-01-21",
-        "2027-01-23",
-        "2027-01-24",
-        "2027-01-25",
-        "2027-01-26",
-        "2027-01-28",
-        "2027-01-30",
-        "2027-01-31"
       ]
-    }
+    },
+    "everyDayFrom": "2026-12-01",
+    "everyDayRule": "Abr, 29 Nov 2026: from 1 Dec 2026 a reel EVERY day, in the cartoon format (automation/cartoon/CARTOON.md). postDates below only matter before everyDayFrom.",
+    "scheduler": "Abr, 29 Nov 2026: Metricool until it holds 20 posts in the calendar month (its free plan cap), then Buffer for the rest of that month (config buffer). plan_week.py plan-day sets item.scheduler."
   },
   "week": {
     "run": "Old weekly mode (plan_week.py plan), no longer used: Mon, Wed, Fri, Sat posts planned on Sunday",
@@ -151,14 +110,14 @@
     "rule": "Alternate by week: even ISO week number uses arjun, odd uses meera.",
     "download": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/{voice}.tar.bz2",
     "provider": "eleven",
-    "providerNote": "Abr, 24 Nov 2026: story reels are voiced with ElevenLabs (Malayalam, eleven_v3) through the ElevenLabs connector. Wired 24 Nov 2026 (automation/ELEVENLABS.md). Each run still falls back to Piper (voices below) by itself when voice_lines.py preflight fails, the connector is missing in the run, or credits are short.",
+    "providerNote": "Abr, 24 Nov 2026: story reels are voiced with ElevenLabs (Malayalam, eleven_v3) through the ElevenLabs connector. Wired 24 Nov 2026 (automation/ELEVENLABS.md). Each run still falls back to Piper (voices below) by itself when voice_lines.py preflight fails, the connector is missing in the run, or credits are short. From 1 Dec 2026 (cartoon reels): ElevenLabs eleven_v4 with Sunaina; when credits run short, the open-source Piper voice meera reads the same lines (cartoon.piperVoice).",
     "eleven": {
-      "model": "eleven_v3",
+      "model": "eleven_v4",
       "languageCode": "ml",
       "monthlyCredits": 10000,
       "cycleStartDay": 24,
       "cycleNote": "The free plan's credits reset on the 24th (next: 24 Dec 2026, 23:07 India time). Runs pass the real balance from account_get_usage to voice_lines.py plan --left.",
-      "maxCharsPerReel": 450,
+      "maxCharsPerReel": 480,
       "reserve": 300,
       "settings": {},
       "cast": {
@@ -166,20 +125,24 @@
         "uncle": "jC5gBeWiOWA75lYTC3ux",
         "appu": "yK5OyHRDkLof80lsqkUP",
         "meenu": "YC7kIECPG5vM2RiP22Rd",
-        "narrator": "yK5OyHRDkLof80lsqkUP"
+        "narrator": "yK5OyHRDkLof80lsqkUP",
+        "sunaina": "8VTILyp3oibFrXwPpZJQ"
       },
       "castNames": {
         "ammachi": "Solly Rajan Philips (older Malayali woman)",
         "uncle": "Aby (middle-aged man, south Kollam Malayalam)",
         "appu": "Ajay - Engaging Malayalam tone (young man, made for reels)",
         "meenu": "Namitha - Young Malayalam Voice (young woman, bright, conversational)",
-        "narrator": "same voice as Appu, so the fixed playkeralam.com sign-off line is voiced once and reused in every reel"
+        "narrator": "same voice as Appu, so the fixed playkeralam.com sign-off line is voiced once and reused in every reel",
+        "sunaina": "Sunaina - Relatable Reels Creator (young woman, reels narrator); the only voice of the cartoon reels"
       },
       "castNote": "Picked 24 Nov 2026 from the ElevenLabs voice library listing (free), no auditions. Library voices work on the free plan through the connector without using a voice slot. Changing a voice id makes every cached line of that character a new line (paid again).",
       "downloadHost": "elevenlabsusercontent.com",
       "downloadHostNote": "Allowed in claude.ai Settings > Capabilities > Allowed websites (24 Nov 2026); voice_lines.py preflight checks it.",
       "attribution": "Voice: ElevenLabs (elevenlabs.io)",
-      "attributionNote": "ElevenLabs' free plan requires crediting ElevenLabs and does not allow commercial use; on a paid plan (Starter or above) set attribution to an empty string."
+      "attributionNote": "ElevenLabs' free plan requires crediting ElevenLabs and does not allow commercial use; on a paid plan (Starter or above) set attribution to an empty string.",
+      "providerNoteV4": "Abr, 29 Nov 2026: cartoon reels use eleven_v4 with the narrator Sunaina (cast 'sunaina') and inline audio tags. v4 costs the same as v3 (1 credit per character).",
+      "maxCharsNote": "Abr, 29 Nov 2026: about 40 s reels, about 420-470 credits each (tags count). 7,674 credits were left on 29 Nov until the 24 Dec reset."
     }
   },
   "captions": {
@@ -200,8 +163,8 @@
     "linkLine": "ലിങ്ക് ബയോയിൽ · Link in bio · playkeralam.com"
   },
   "reels": {
-    "minSeconds": 30,
-    "maxSeconds": 45,
+    "minSeconds": 35,
+    "maxSeconds": 46,
     "width": 1080,
     "height": 1920,
     "fps": 30
@@ -212,5 +175,25 @@
     "minSlides": 3,
     "maxSlides": 6,
     "jpegQuality": 92
+  },
+  "buffer": {
+    "organizationId": "6b0c15740e0b62c514933aba",
+    "organizationName": "My organization",
+    "channelId": "6b0c16808541f09ecbe3732c",
+    "channelName": "playkeralam",
+    "service": "instagram",
+    "note": "Connected 29 Nov 2026 (free plan: 3 channels, 10 scheduled posts per channel). Used when Metricool's monthly 20 is used up. First post: the CID Moosa voiced reel, 30 Nov 2026 21:00."
+  },
+  "cartoon": {
+    "from": "2026-12-01",
+    "rule": "Abr, 29 Nov 2026: every reel is a 3D cartoon promo made like the CID Moosa voiced reel of 30 Nov 2026: brand opener first (<game> + playkeralam.com, reusing the last line), a hook, then the game's features shown in its own cartoon world, one narrator. Only each game's own world and characters on screen (no family cast). The rule book is automation/cartoon/CARTOON.md.",
+    "targetSeconds": 40,
+    "minSeconds": 35,
+    "maxSeconds": 46,
+    "narrator": "sunaina",
+    "piperVoice": "meera",
+    "piperSpeed": 1.15,
+    "onFailure": "Skip the day: no reel, push notification saying what failed. There is no time limit; take as long as the build needs.",
+    "model": "claude-opus-5-5"
   }
 }

@@ -37,7 +37,7 @@ from common import AUTOMATION  # noqa: E402
 from voice import VOICE_CACHE, eleven_cfg, eleven_prompt, eleven_voice, line_key  # noqa: E402
 
 USAGE = AUTOMATION / "voice-usage.json"
-CAST = ("ammachi", "uncle", "appu", "meenu", "narrator")
+CAST = ("ammachi", "uncle", "appu", "meenu", "narrator", "sunaina")
 DOWNLOAD_HOST = "elevenlabsusercontent.com"
 
 

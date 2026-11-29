@@ -1,6 +1,7 @@
 # Play Keralam Instagram: the daily reel run
 
-Every morning (about 8:10 India time) a fresh Claude session runs this playbook. On a **posting day** it
+Every morning (about 8:10 India time) a fresh Claude session runs this playbook. (From 1 Dec 2026 every day is a
+posting day and the reel is a cartoon reel: see *Cartoon reels* below and `automation/cartoon/CARTOON.md`.) On a **posting day** it
 makes **one voiced reel** for **@playkeralam** and schedules it to go out at **9:00 pm the same day**, fully
 automatically: no drafts, no approval. Posting days are listed month by month in `config.json` →
 `daily.postDates`. Abr's rule (23 Oct 2026), made to fit Metricool's free plan of 20 published posts a month:
@@ -35,6 +36,19 @@ goes out. There are **only reels** now: no carousels or image posts.
   *Reel style*. Hook on frame 0, items synced to the voice, proper conjuncts. The model is
   `automation/examples/story-thaaranira.json`.
 - **Fully automatic**: `autoPublish: true`, `draft: false`. Don't wait for anyone.
+
+## Cartoon reels (Abr, 29 Nov 2026): from 1 Dec 2026 this section wins over everything below it
+
+From **1 December 2026** there is a reel **every day** (no posting calendar; `daily.everyDayFrom`), and every reel is a
+**3D cartoon promo made like the CID Moosa voiced reel** of 30 Nov 2026: a brand opener (the game + playkeralam.com, reusing
+the last line), a hook, the game's features shown as action in **the game's own world only** (no family cast), one
+narrator, **about 40 s**. Voice: ElevenLabs **eleven_v4**, the voice **Sunaina** (`voice.eleven.cast.sunaina`), with audio
+tags; when credits run short, the open-source Piper voice **meera**. Scheduling: **Metricool** until it holds 20 posts in
+the month, then **Buffer** (`config.json` buffer) for the rest of the month; `plan-day` gives `item.scheduler`. No time
+limit: if the reel still can't be made properly, skip the day and send a push notification.
+**The full procedure is `automation/cartoon/CARTOON.md`**: it replaces step 3 (*Make the reel*) and adds the Buffer path to
+step 5; steps 1, 2, 4 and 6 stay, with the changes it lists. The story-reel rules, cast, places, recipes and B rules
+below no longer apply to daily reels (keep them for reference).
 
 ## Story reels (Abr, 24 Nov 2026) — this section wins over everything below it
 

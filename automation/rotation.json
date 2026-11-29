@@ -539,6 +539,28 @@
      "ammachi"
     ]
    }
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "reel",
+   "topic": "cidmoosa",
+   "format": "cartoon-promo",
+   "run": "manual",
+   "scheduler": "buffer",
+   "bufferPostId": "6b0c18247efd61abd336369a",
+   "folder": "2026-11-30-cidmoosa-voiced-reel",
+   "title": "CID Moosa voiced cartoon promo (made by hand in chat on 29 Nov 2026, the model for the December format): brand opener, Kerala's most wanted is a detective, the gadgets, the route, playkeralam.com",
+   "look": {
+    "theme": "cartoon",
+    "world": "Kerala highway chase"
+   },
+   "voice": {
+    "provider": "eleven",
+    "model": "eleven_v4",
+    "speaker": "sunaina",
+    "credits": 740
+   },
+   "note": "manual post outside the rotation (rotation 'next' not moved)"
   }
  ]
 }

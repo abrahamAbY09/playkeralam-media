@@ -4,7 +4,8 @@
     python3 plan_week.py plan-day --run-date YYYY-MM-DD  # (current daily mode) today's one reel; exit 3 = skip
     python3 plan_week.py calendar --month YYYY-MM [--start YYYY-MM-DD]  # posting days for a month, by Abr's rule
     python3 plan_week.py record --plan plan.json --results results.json
-        results.json: [{"slot": 0, "date": "...", "metricoolUuid": "...", "folder": "...", "title": "..."}, ...]
+        results.json: [{"slot": 0, "date": "...", "scheduler": "metricool"|"buffer", "metricoolUuid": "..." or
+                        "bufferPostId": "...", "folder": "...", "title": "..."}, ...]
         Moves 'next' on by the slots recorded (wrapping into the next cycle) and appends to history.
 
 The daily run fires every morning, but posts only on the dates in config.json "daily" -> "postDates"
@@ -12,6 +13,9 @@ The daily run fires every morning, but posts only on the dates in config.json "d
 month: post on every Tuesday, Thursday, Saturday and Sunday, then spread whatever the cap leaves evenly over
 Mondays, Wednesdays and Fridays through the month. `calendar` works that out for a month; paste its dates
 into postDates. A month with no list gets no reels (the run stops and says the calendar needs extending).
+
+From config daily.everyDayFrom (1 Dec 2026, Abr's rule of 29 Nov) every day is a posting day: Metricool takes the
+first 20 posts of a calendar month (its free plan cap) and Buffer the rest (plan-day sets item.scheduler).
 
 A daily plan is also skipped when the daily run has already recorded today's reel (a history entry for
 today with "run": "daily"). Posts left from the old weekly run don't block a posting day.
@@ -87,11 +91,14 @@ def plan_day(run_date):
     wd = day.strftime("%A")
     month = day.isoformat()[:7]
     dates = daily["postDates"].get(month)
-    if dates is None:
+    every = daily.get("everyDayFrom")
+    if every and day.isoformat() >= every:
+        pass  # Abr, 29 Nov 2026: a reel every day from everyDayFrom; no calendar needed
+    elif dates is None:
         print(json.dumps({"skip": f"no posting calendar for {month} yet: extend config.json daily.postDates "
                                   f"(python3 automation/scripts/plan_week.py calendar --month {month})"}))
         sys.exit(3)
-    if day.isoformat() not in dates:
+    elif day.isoformat() not in dates:
         print(json.dumps({"skip": f"{run_date} ({wd}) is not a posting day in the {month} calendar"}))
         sys.exit(3)
     if any(h.get("date") == day.isoformat() and h.get("run") == "daily" for h in rot["history"]):
@@ -103,13 +110,21 @@ def plan_day(run_date):
     item = {"slot": 0, "rotationIndex": index, "cycle": cycle, "date": day.isoformat(), "weekday": wd,
             "time": daily["time"], "kind": "reel", "run": "daily", **t,
             "folder": f"{day.isoformat()}-{t['topic'].replace('general:', '')}-reel"}
-    month_counts = {}
-    for h in rot["history"]:
-        month_counts[h["date"][:7]] = month_counts.get(h["date"][:7], 0) + 1
-    month_counts[item["date"][:7]] = month_counts.get(item["date"][:7], 0) + 1
-    over = {k: v for k, v in month_counts.items() if v > CONFIG["metricool"]["monthlyPostLimit"]}
-    print(json.dumps({"runDate": run_date, "items": [item], "monthCounts": month_counts, "overLimit": over,
-                      "note": "One reel, posted at 9 pm today. If overLimit is not empty, stop and report it; do not schedule."},
+    # Scheduler (Abr, 29 Nov 2026): Metricool until it holds its monthly cap of posts, then Buffer for the rest of
+    # the month. Entries without "scheduler" were all Metricool posts.
+    limit = CONFIG["metricool"]["monthlyPostLimit"]
+    metricool_used = sum(1 for h in rot["history"] if h["date"][:7] == month and h.get("note") != "skipped"
+                         and h.get("scheduler", "metricool") == "metricool")
+    item["scheduler"] = "metricool" if metricool_used < limit else "buffer"
+    cartoon = CONFIG.get("cartoon", {})
+    if cartoon.get("from") and day.isoformat() >= cartoon["from"]:
+        item["style"] = "cartoon"
+        item["seconds"] = [cartoon.get("minSeconds", 35), cartoon.get("maxSeconds", 46)]
+    recent = [h["topic"] for h in rot["history"] if h.get("note") != "skipped"][-6:]
+    print(json.dumps({"runDate": run_date, "items": [item], "metricoolUsedThisMonth": metricool_used,
+                      "metricoolLimit": limit, "recentTopics": recent,
+                      "note": "One reel, posted at 9 pm today through item.scheduler (metricool or buffer). "
+                              "If Metricool refuses the post because the plan's monthly limit is reached, use Buffer."},
                      ensure_ascii=False, indent=1))
 
 

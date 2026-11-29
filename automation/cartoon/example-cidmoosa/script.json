@@ -1,0 +1,237 @@
+{
+ "_about": "CID Moosa voiced reel (30 Nov 2026), the worked example. Source frames are the frames story.js draws (0..sourceFrames-1); the voice decides the real timing.",
+ "game": "cidmoosa",
+ "fps": 30,
+ "sourceFrames": 1350,
+ "lead": 0.06,
+ "gap": 0.15,
+ "tail": 1.1,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "opener": {
+  "line": 16,
+  "fromPause": 0,
+  "frames": [
+   1618,
+   1700
+  ]
+ },
+ "events": {
+  "siren_end": 64,
+  "whip": 64,
+  "arch": 150,
+  "btn0": 234,
+  "btn1": 245,
+  "btn2": 256,
+  "btn3": 267,
+  "goli": 296,
+  "oil_spin": 392,
+  "smoke": 452,
+  "achoo1": 560,
+  "achoo2": 580,
+  "thorappan": 660,
+  "egg_throw": 736,
+  "splat": 748,
+  "plate": 810,
+  "heat_flash": 846,
+  "heat2": 877,
+  "heat3": 892,
+  "heat4": 907,
+  "heat5": 922,
+  "kuttanad": 948,
+  "munnar": 1014,
+  "bekal": 1068,
+  "rain_end": 1140,
+  "fuel": 1170,
+  "garage": 1180,
+  "upgrade": 1186,
+  "kasaragod": 1230,
+  "end": 1290
+ },
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 96,
+   "shot": "hook poster",
+   "en": "Kerala's most wanted... is a detective!",
+   "ml": "[dramatically] കേരളത്തിലെ മോസ്റ്റ് വാണ്ടഡ്... ഒരു ഡിറ്റക്ടീവ്!",
+   "anchors": [
+    {
+     "frame": 44,
+     "pause": 0,
+     "off": -0.05
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "f0": 96,
+   "f1": 222,
+   "shot": "chase + arch",
+   "en": "Trivandrum to Kasaragod! The whole Kerala police behind him!",
+   "ml": "തിരുവനന്തപുരം ടു കാസർഗോഡ്! [excited] പിന്നാലെ കേരള പോലീസ് മുഴുവനും!",
+   "anchors": [
+    {
+     "frame": 150,
+     "pause": 0,
+     "off": -0.08
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "f0": 222,
+   "f1": 288,
+   "shot": "dashboard",
+   "en": "Luckily, the car is fully loaded!",
+   "ml": "[mischievously] ഭാഗ്യത്തിന്, കാറ് ഫുൾ ലോഡഡാണ്!"
+  },
+  {
+   "n": 4,
+   "f0": 288,
+   "f1": 372,
+   "shot": "goli",
+   "en": "Goli! A hundred marbles on the road, bikes go flat!",
+   "ml": "[excited] ഗോലി! നൂറ് ഗോലി റോഡിൽ, ബൈക്കുകൾ ഫ്ലാറ്റ്!"
+  },
+  {
+   "n": 5,
+   "f0": 372,
+   "f1": 444,
+   "shot": "oil",
+   "en": "Pour oil... the jeep spins round!",
+   "ml": "ഓയിൽ ഒഴിച്ചാൽ... ജീപ്പ് വട്ടം കറങ്ങും!"
+  },
+  {
+   "n": 6,
+   "f0": 444,
+   "f1": 516,
+   "shot": "smoke",
+   "en": "Hit the smoke, then they can't see a thing!",
+   "ml": "സ്മോക്ക് അടിച്ചാൽ, പിന്നെ ഒന്നും കാണില്ല!"
+  },
+  {
+   "n": 7,
+   "f0": 516,
+   "f1": 594,
+   "shot": "chilli",
+   "en": "Chilli powder! Police sneezing non-stop!",
+   "ml": "മുളകുപൊടി! [laughs] തുമ്മി തുമ്മി പോലീസ്!",
+   "anchors": [
+    {
+     "frame": 560,
+     "pause": 1,
+     "off": -0.06
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "f0": 594,
+   "f1": 660,
+   "shot": "bumper",
+   "en": "Police right on your bumper?",
+   "ml": "പോലീസ് ബമ്പറിൽ തന്നെയുണ്ടോ?"
+  },
+  {
+   "n": 9,
+   "f0": 660,
+   "f1": 726,
+   "shot": "thorappan",
+   "en": "Then... Thorappan mode!",
+   "ml": "[dramatically] എങ്കിൽ... തൊരപ്പൻ മോഡ്!"
+  },
+  {
+   "n": 10,
+   "f0": 726,
+   "f1": 786,
+   "shot": "eggs",
+   "en": "Egg! There go the driver's eyes!",
+   "ml": "മുട്ട! ഡ്രൈവറുടെ കണ്ണ് പോയി!"
+  },
+  {
+   "n": 11,
+   "f0": 786,
+   "f1": 846,
+   "shot": "steel plates",
+   "en": "Steel plate! Bike down!",
+   "ml": "സ്റ്റീൽ പ്ലേറ്റ്! [laughs] ബൈക്ക് താഴെ!"
+  },
+  {
+   "n": 12,
+   "f0": 846,
+   "f1": 948,
+   "shot": "heat",
+   "en": "But the further you go, the hotter it gets... heat level five!",
+   "ml": "പക്ഷേ, പോകുന്തോറും ചൂട് കൂടും... ഹീറ്റ് ലെവൽ അഞ്ച്!",
+   "anchors": [
+    {
+     "frame": 922,
+     "pause": 2,
+     "off": -0.05
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "f0": 948,
+   "f1": 1068,
+   "shot": "kuttanad + munnar",
+   "en": "Kuttanad, Munnar... 61 places across 14 districts!",
+   "ml": "കുട്ടനാട്, മൂന്നാർ... 14 ജില്ലകളിലെ 61 സ്ഥലങ്ങൾ!",
+   "anchors": [
+    {
+     "frame": 1014,
+     "pause": 0,
+     "off": -0.08
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "f0": 1068,
+   "f1": 1140,
+   "shot": "bekal rain",
+   "en": "Day, night... and the rain too!",
+   "ml": "പകലും രാത്രിയും... പിന്നെ മഴയും!"
+  },
+  {
+   "n": 15,
+   "f0": 1140,
+   "f1": 1230,
+   "shot": "fuel + garage",
+   "en": "Grab fuel, earn case points, upgrade the car!",
+   "ml": "ഫ്യൂവൽ എടുക്ക്, കേസ് പോയിന്റ് നേടി കാർ അപ്ഗ്രേഡ് ചെയ്യ്!",
+   "anchors": [
+    {
+     "frame": 1170,
+     "at": 0.62,
+     "off": 0.0
+    },
+    {
+     "frame": 1180,
+     "pause": 0,
+     "off": -0.08
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "f0": 1230,
+   "f1": 1350,
+   "shot": "kasaragod + end card",
+   "en": "Can you reach Kasaragod? CID Moosa, at playkeralam dot com!",
+   "ml": "[curious] കാസർഗോഡ് എത്തുമോ? [excited] സി.ഐ.ഡി. മൂസ, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": [
+    {
+     "frame": 1290,
+     "pause": 0,
+     "off": -0.1
+    }
+   ]
+  }
+ ]
+}
