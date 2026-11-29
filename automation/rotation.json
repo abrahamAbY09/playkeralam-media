@@ -38,8 +38,8 @@
   "weekend-challenge",
   "all-games"
  ],
- "cycle": 1,
- "next": 15,
+ "cycle": 2,
+ "next": 0,
  "history": [
   {
    "date": "2026-10-20",
@@ -515,6 +515,29 @@
    "voice": {
     "provider": "eleven",
     "credits": 407
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "reel",
+   "topic": "general:daily-four",
+   "format": "daily-four",
+   "rotationIndex": 15,
+   "cycle": 1,
+   "run": "daily",
+   "metricoolUuid": "4995782011096681404",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7540170&openWithPostUuid=4995782011096681404",
+   "folder": "2026-11-29-daily-four-reel",
+   "title": "Daily-five story reel in the morning living room: Meenu bets Appu she'll finish all five daily games before her tea cools; four lamps lit, stuck on Vaakku No. 67; Ammachi answers (new moon) and had done her five at 6 am; tag your chai buddy",
+   "look": {
+    "theme": "story",
+    "setting": "living-room",
+    "tint": "morning",
+    "cast": [
+     "meenu",
+     "appu",
+     "ammachi"
+    ]
    }
   }
  ]
