@@ -1,0 +1,141 @@
+{
+ "game": "katha",
+ "date": "2026-12-01",
+ "folder": "2026-12-01-katha-reel",
+ "fps": 30,
+ "sourceFrames": 1035,
+ "lead": 0.06,
+ "gap": 0.32,
+ "tail": 1.6,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "mystery"
+ },
+ "opener": {
+  "line": 10,
+  "fromPause": 1,
+  "frames": [
+   958,
+   1030
+  ]
+ },
+ "events": {
+  "slam": 60,
+  "flip": 125,
+  "qmark": 164,
+  "roll_top": 200,
+  "roll_bot": 222,
+  "ten": 251,
+  "easy": 314,
+  "med": 344,
+  "hard": 380,
+  "exit": 412,
+  "tix": 440,
+  "x1": 494,
+  "tear1": 505,
+  "hint1": 516,
+  "x2": 590,
+  "tear2": 600,
+  "hint2": 611,
+  "proj": 674,
+  "type": 680,
+  "pop": 816,
+  "rack_back": 877,
+  "end": 927
+ },
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 95,
+   "shot": "hook: black bar slams over marquee",
+   "en": "Someone erased this film's name!",
+   "ml": "[dramatically] ഈ സിനിമയുടെ പേര് ആരോ മായ്ച്ചു!",
+   "anchors": []
+  },
+  {
+   "n": 2,
+   "f0": 95,
+   "f1": 195,
+   "shot": "book opens, story pages",
+   "en": "Only the story's left... which film?",
+   "ml": "കഥ മാത്രം ബാക്കി... [curious] സിനിമ ഏതാ?",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 195,
+   "f1": 296,
+   "shot": "ten reel cans drop",
+   "en": "Ten stories a day, ten Malayalam films!",
+   "ml": "ദിവസവും പത്ത് കഥ, പത്ത് മലയാളം പടം!",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 296,
+   "f1": 410,
+   "shot": "cans light easy/medium/hard",
+   "en": "Easy first, then medium, then hard!",
+   "ml": "ആദ്യം ഈസി, പിന്നെ മീഡിയം, ഒടുവിൽ ഹാർഡ്!",
+   "anchors": []
+  },
+  {
+   "n": 5,
+   "f0": 410,
+   "f1": 479,
+   "shot": "three tickets fan out",
+   "en": "Three tries for every story!",
+   "ml": "ഓരോ കഥയ്ക്കും മൂന്ന് ചാൻസ്!",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 479,
+   "f1": 574,
+   "shot": "ticket tears, hint 1",
+   "en": "Miss once? You get the year and genre!",
+   "ml": "ഒന്ന് തെറ്റിയാൽ? വർഷവും ജോണറും കിട്ടും!",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 574,
+   "f1": 674,
+   "shot": "ticket tears, hint 2",
+   "en": "Miss again? Director and top star!",
+   "ml": "പിന്നേം തെറ്റിയാൽ? ഡയറക്ടറും മെയിൻ സ്റ്റാറും!",
+   "anchors": []
+  },
+  {
+   "n": 8,
+   "f0": 674,
+   "f1": 789,
+   "shot": "yesterday story on screen",
+   "en": "Yesterday's story: a king who fought the British...",
+   "ml": "ഇന്നലത്തെ കഥ: ബ്രിട്ടീഷുകാരോട് പൊരുതിയ രാജാവ്...",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 789,
+   "f1": 877,
+   "shot": "bar shatters, title lights",
+   "en": "Answer: Kerala Varma Pazhassi Raja!",
+   "ml": "[excited] ഉത്തരം: കേരളവർമ്മ പഴശ്ശിരാജ!",
+   "anchors": []
+  },
+  {
+   "n": 10,
+   "f0": 877,
+   "f1": 1035,
+   "shot": "end card",
+   "en": "Can you get all ten today? Katha, at playkeralam dot com!",
+   "ml": "[curious] ഇന്ന് പത്തും കിട്ടുമോ? [excited] കഥ, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": []
+  }
+ ]
+}
