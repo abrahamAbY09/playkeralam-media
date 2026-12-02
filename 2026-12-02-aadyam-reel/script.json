@@ -1,0 +1,160 @@
+{
+ "game": "aadyam",
+ "date": "2026-12-02",
+ "folder": "2026-12-02-aadyam-reel",
+ "fps": 30,
+ "sourceFrames": 1109,
+ "lead": 0.06,
+ "gap": 0.3,
+ "tail": 1.6,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "playful"
+ },
+ "opener": {
+  "line": 10,
+  "fromPause": 0,
+  "frames": [
+   1040,
+   1105
+  ]
+ },
+ "events": {
+  "boom": 0,
+  "lamp1": 12,
+  "lamp2": 30,
+  "lamp3": 48,
+  "flipA": 106,
+  "flipB": 153,
+  "dir": 192,
+  "star1": 212,
+  "star2": 219,
+  "star3": 226,
+  "qwob": 250,
+  "glove": 302,
+  "tap": 314,
+  "tearA": 350,
+  "tearB": 355,
+  "green": 379,
+  "launch": 381,
+  "flag": 408,
+  "brakeA": 411,
+  "tape": 426,
+  "brakeB": 425,
+  "board": 498,
+  "right1": 500,
+  "right2": 515,
+  "right3": 530,
+  "wrong": 557,
+  "runover": 581,
+  "harder": 610,
+  "tier0": 628,
+  "tier1": 638,
+  "tier2": 648,
+  "tier3": 658,
+  "tier4": 668,
+  "tier5": 678,
+  "tier6": 688,
+  "flash8": 704,
+  "swoop": 772,
+  "shutter": 798,
+  "queue": 845,
+  "end": 944,
+  "card": 1001
+ },
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 105,
+   "shot": "hook: two ticket carts at the start line",
+   "en": "Two films... which came out FIRST?",
+   "ml": "[dramatically] രണ്ട് സിനിമ... ഏതാ ആദ്യം ഇറങ്ങിയത്?",
+   "anchors": []
+  },
+  {
+   "n": 2,
+   "f0": 105,
+   "f1": 190,
+   "shot": "titles land on the two tickets",
+   "en": "Rajavinte Makan? Or Johnnie Walker?",
+   "ml": "രാജാവിന്റെ മകനോ? ജോണി വാക്കറോ?",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 190,
+   "f1": 298,
+   "shot": "ticket close-up: director, 3 stars, stub ?",
+   "en": "Director and stars... no date!",
+   "ml": "ഡയറക്ടറും താരങ്ങളുമുണ്ട്, ഡേറ്റ് മാത്രമില്ല!",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 298,
+   "f1": 377,
+   "shot": "giant tap, stub tears",
+   "en": "Tap one... the stub tears off!",
+   "ml": "ഒന്ന് തൊട്ടാൽ, സ്റ്റബ്ബ് കീറും!",
+   "anchors": []
+  },
+  {
+   "n": 5,
+   "f0": 377,
+   "f1": 498,
+   "shot": "dates revealed, race on time track, gap tape",
+   "en": "Rajavinte Makan! 5 years 8 months earlier!",
+   "ml": "[excited] രാജാവിന്റെ മകൻ! അഞ്ചു വർഷം എട്ടു മാസം മുമ്പേ!",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 498,
+   "f1": 610,
+   "shot": "scoreboard counts up; wrong = red X",
+   "en": "Right? Next! Wrong? Run over!",
+   "ml": "ശരിയായാൽ അടുത്തത്, തെറ്റിയാൽ കളി തീർന്നു!",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 610,
+   "f1": 704,
+   "shot": "tier board drops",
+   "en": "Every two right... harder!",
+   "ml": "ഓരോ രണ്ട് ശരിക്കും കളി കടുക്കും!",
+   "anchors": []
+  },
+  {
+   "n": 8,
+   "f0": 704,
+   "f1": 845,
+   "shot": "wide gap -> photo finish",
+   "en": "15+ years apart... then under a month!",
+   "ml": "പതിനഞ്ച് കൊല്ലം ഗ്യാപ്പ്... [whispers] ഒടുവിൽ ഒരു മാസം പോലുമില്ല!",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 845,
+   "f1": 944,
+   "shot": "crane up: endless line of tickets",
+   "en": "1,905 Malayalam films!",
+   "ml": "ആയിരത്തി തൊള്ളായിരത്തി അഞ്ച് മലയാള സിനിമകൾ!",
+   "anchors": []
+  },
+  {
+   "n": 10,
+   "f0": 944,
+   "f1": 1109,
+   "shot": "finish arch, end card",
+   "en": "How many in a row can YOU get?",
+   "ml": "[curious] തുടർച്ചയായി എത്ര കിട്ടും? [excited] ആദ്യം, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": []
+  }
+ ]
+}
