@@ -13,8 +13,9 @@ Abr's choices (29 Nov 2026):
 - **Voice: ElevenLabs `eleven_v4`, the voice "Sunaina - Relatable Reels Creator"** (`config.json` voice.eleven.cast.sunaina,
   `8VTILyp3oibFrXwPpZJQ`), with audio tags where the read needs them. When credits run short, the **open-source Piper voice
   meera** reads the same lines (tags dropped). Credits reset on the 24th of each month.
-- **Scheduling: Metricool** until it holds 20 posts in the calendar month (its free plan cap), **then Buffer** for the rest
-  of that month. `plan-day` says which in `item.scheduler`.
+- **Scheduling: Postlytics** (from 3 Dec 2026; Abr, 2 Dec 2026), our own Instagram MCP server: no monthly cap, and it
+  DMs the game link to anyone who comments "link". `plan-day` says which in `item.scheduler`. Metricool (20 a month)
+  then Buffer are only a fallback when Postlytics is missing or fails twice.
 - **No time limit.** Take as long and work as carefully as the reel needs. If it still can't be made properly, **skip the
   day**: post nothing, send a push notification saying what failed.
 
@@ -69,7 +70,7 @@ world for the same game.
 
 Work in `automation/work/<today>/<folder>/` (git-ignored); call it REEL below. T = `automation/cartoon/tools`.
 
-1. **Plan**: playbook step 2 (`plan_week.py plan-day`). The item has `topic`, `scheduler` (metricool or buffer) and
+1. **Plan**: playbook step 2 (`plan_week.py plan-day`). The item has `topic`, `scheduler` (postlytics, metricool or buffer) and
    `style: "cartoon"`. Skip rules are as in the playbook.
 2. **Skill**: load the `cartoon-audio-short` skill with the Skill tool (`anthropic-skills:cartoon-audio-short`) and use its
    Stage 4 craft rules (shot plan, cameras, motion, look check, engine gotchas). Its `kit/` folder isn't shipped with the
@@ -137,6 +138,18 @@ Work in `automation/work/<today>/<folder>/` (git-ignored); call it REEL below. T
     `https://raw.githubusercontent.com/abrahamAbY09/playkeralam-media/<commit sha>/<folder>/reel.mp4` (the `main` link can
     answer 404 for a few minutes after a push; the commit link works at once). Check it answers 200 with the right size.
 14. **Schedule at 21:00 today**:
+    - `item.scheduler == "postlytics"`: call the Postlytics tool `ig_schedule_post` (its tools are named `ig_*`;
+      ToolSearch `ig_schedule_post` if they are deferred) once with `account` "playkeralam", `type` "REEL",
+      `mediaUrl` = the commit-pinned reel.mp4 link, `coverUrl` = the commit-pinned link of `<folder>/cover.jpg`,
+      `caption` = caption.txt exactly, `publishAt` "<today>T21:00:00+05:30", `shareToFeed` true, `aiGenerated` true,
+      `dm` {"keywords": config postlytics.dmKeywords, "message": "Here you go {username} 🎮 <the game's link, the same
+      link as the caption's link line>", "publicReply": "Sent you the link in DM 📩"}. The result must show
+      `status` scheduled, preparing or ready and `publishAt` 21:00 IST; keep its post `id`. If it answers
+      `status` failed or an error, read the error, fix what it says (caption limits, a link not yet live) and call it
+      once more. If the Postlytics tools aren't in the session or it fails twice, fall back: Metricool (playbook step 5),
+      or Buffer when Metricool's monthly 20 are used, and say so in the report and a push notification.
+      Before scheduling, `ig_list_posts` (from <today>T00:00+05:30 to <today>T23:59+05:30): if a post at 21:00 today
+      was created by this routine today (same folder's reel), don't schedule a second one.
     - `item.scheduler == "metricool"`: playbook step 5 with the commit-pinned link and `coverMs` from `out/reel.json`. If
       Metricool refuses because the monthly limit is reached, use Buffer instead and note it.
     - `item.scheduler == "buffer"`: load `mcp__Buffer__create_post` (ToolSearch `select:mcp__Buffer__create_post,mcp__Buffer__get_post,mcp__Buffer__list_posts,mcp__Buffer__list_channels`).
@@ -146,11 +159,11 @@ Work in `automation/work/<today>/<folder>/` (git-ignored); call it REEL below. T
       "metadata": {"thumbnailOffset": <coverMs>}}}], `metadata` {"instagram": {"type": "reel", "shouldShareToFeed": true,
       "isAiGenerated": true}}. Keep the returned post `id`; confirm `status` "scheduled" and `dueAt` 15:30 UTC. If the
       Buffer tools aren't in the session or the call fails twice, don't post: push notification, report it.
-15. **Record**: results.json as in playbook step 6 plus `"scheduler"`, and `"bufferPostId"` for Buffer posts, `"look"`
+15. **Record**: results.json as in playbook step 6 plus `"scheduler"`, `"postlyticsPostId"` for Postlytics posts, and `"bufferPostId"` for Buffer posts, `"look"`
     {"theme": "cartoon", "world": "<one phrase>", "mood": ...} and `"voice"` {"provider", "model", "speaker",
     "credits"}; `plan_week.py record`; commit and push `automation/rotation.json`.
 16. **Report** (playbook step 6.4-6.5): what goes out tonight, the hook, the world, the voice (ElevenLabs credits used and
-    left, or Piper and why), the scheduler (Metricool planner link or Buffer post id), the reel link, and anything that
+    left, or Piper and why), the scheduler (Postlytics post id and status, or the Metricool planner link / Buffer post id when it fell back), the reel link, and anything that
     failed. Send reel.mp4 with SendUserFile.
 
 ## Kit reference

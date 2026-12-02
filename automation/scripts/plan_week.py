@@ -116,6 +116,10 @@ def plan_day(run_date):
     metricool_used = sum(1 for h in rot["history"] if h["date"][:7] == month and h.get("note") != "skipped"
                          and h.get("scheduler", "metricool") == "metricool")
     item["scheduler"] = "metricool" if metricool_used < limit else "buffer"
+    # Abr, 2 Dec 2026: from postlytics.from every reel goes through Postlytics (our own MCP server, no cap).
+    plx = CONFIG.get("postlytics", {})
+    if plx.get("from") and day.isoformat() >= plx["from"]:
+        item["scheduler"] = "postlytics"
     cartoon = CONFIG.get("cartoon", {})
     if cartoon.get("from") and day.isoformat() >= cartoon["from"]:
         item["style"] = "cartoon"
@@ -123,8 +127,8 @@ def plan_day(run_date):
     recent = [h["topic"] for h in rot["history"] if h.get("note") != "skipped"][-6:]
     print(json.dumps({"runDate": run_date, "items": [item], "metricoolUsedThisMonth": metricool_used,
                       "metricoolLimit": limit, "recentTopics": recent,
-                      "note": "One reel, posted at 9 pm today through item.scheduler (metricool or buffer). "
-                              "If Metricool refuses the post because the plan's monthly limit is reached, use Buffer."},
+                      "note": "One reel, posted at 9 pm today through item.scheduler (postlytics, metricool or buffer). "
+                              "If Postlytics is missing or fails twice, fall back to Metricool (Buffer when its cap is reached)."},
                      ensure_ascii=False, indent=1))
 
 

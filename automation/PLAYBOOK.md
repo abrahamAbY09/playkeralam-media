@@ -43,8 +43,8 @@ From **1 December 2026** there is a reel **every day** (no posting calendar; `da
 **3D cartoon promo made like the CID Moosa voiced reel** of 30 Nov 2026: a brand opener (the game + playkeralam.com, reusing
 the last line), a hook, the game's features shown as action in **the game's own world only** (no family cast), one
 narrator, **about 40 s**. Voice: ElevenLabs **eleven_v4**, the voice **Sunaina** (`voice.eleven.cast.sunaina`), with audio
-tags; when credits run short, the open-source Piper voice **meera**. Scheduling: **Metricool** until it holds 20 posts in
-the month, then **Buffer** (`config.json` buffer) for the rest of the month; `plan-day` gives `item.scheduler`. No time
+tags; when credits run short, the open-source Piper voice **meera**. Scheduling: **Postlytics** from 3 Dec 2026 (Abr, 2 Dec 2026;
+`config.json` postlytics, CARTOON.md step 14); Metricool/Buffer only as a fallback; `plan-day` gives `item.scheduler`. No time
 limit: if the reel still can't be made properly, skip the day and send a push notification.
 **The full procedure is `automation/cartoon/CARTOON.md`**: it replaces step 3 (*Make the reel*) and adds the Buffer path to
 step 5; steps 1, 2, 4 and 6 stay, with the changes it lists. The story-reel rules, cast, places, recipes and B rules
@@ -231,6 +231,8 @@ python3 automation/scripts/plan_week.py plan-day --run-date <today> > automation
   telling Abr the calendar has run out and needs extending (`plan_week.py calendar --month YYYY-MM` builds a
   month by his rule). Posts left from the old weekly run (26, 28, 30 and 31 Oct 2026) do **not** block a
   posting day: a second post on those days is fine.
+- When `item.scheduler` is "postlytics", the duplicate check is CARTOON.md step 14's `ig_list_posts`; skip the
+  Metricool check below. Otherwise:
 - Also call Metricool `getScheduledPosts` (brandId `7540170`, today 00:00 to 23:59, timezone Asia/Calcutta).
   If a REEL at 9 pm today was **created today** (its `creationDate` is today), this routine already
   scheduled it: don't schedule a second one; say so and stop. Any other post at 9 pm today (one scheduled
@@ -356,6 +358,8 @@ in the recipes below is for the on-screen text inside the reel only.
 
 ## 5. Schedule in Metricool
 
+From 3 Dec 2026 this is only the fallback: the daily reel is scheduled through **Postlytics** (CARTOON.md step 14).
+
 Call `createScheduledPost` with `blogId` `"7540170"` and `date` `"<today>T21:00:00+05:30"`.
 `info` is a JSON string:
 
@@ -377,12 +381,13 @@ format, too many hashtags, a link not yet live) and try once more; if it fails a
 1. Write `results.json`: `[{"slot": 0, "date": "<today>", "metricoolUuid": "...", "plannerUrl": "...", "folder": "...", "title": "<short description>"}]`, then
    `python3 automation/scripts/plan_week.py record --plan plan.json --results results.json`.
 2. Commit `automation/rotation.json` ("Rotation after <today>") and push.
-3. Call `getScheduledPosts` for today and confirm the reel is there at 9 pm, `autoPublish` true and not a draft.
+3. Confirm the reel is set for 9 pm: for Postlytics, `ig_get_post` with the post id (status scheduled, preparing or
+   ready; `dryRun` false); for a Metricool fallback, `getScheduledPosts` for today (`autoPublish` true, not a draft).
 4. **Show the reel in this chat.** Send `reel.mp4` with `SendUserFile` so Abr can watch it right in this run's
    chat. Then, if the harness gives you this session's own address (it appears in your commit-attribution
    instructions as `https://claude.ai/code/session_...`), include it.
 5. Finish with a short summary for Abr:
    - what goes out tonight (topic, format, the caption's first line) and that it is set for 9:00 pm;
    - **where to watch it**: this chat's address (if you have it), the reel's public link
-     (`https://raw.githubusercontent.com/abrahamAbY09/playkeralam-media/main/<folder>/reel.mp4`) and the Metricool planner link;
+     (`https://raw.githubusercontent.com/abrahamAbY09/playkeralam-media/main/<folder>/reel.mp4`) and the Postlytics post id (or the Metricool planner link on a fallback);
    - anything that failed or looked off. No other questions; nothing needs his OK.

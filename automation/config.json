@@ -57,7 +57,7 @@
     },
     "everyDayFrom": "2026-12-01",
     "everyDayRule": "Abr, 29 Nov 2026: from 1 Dec 2026 a reel EVERY day, in the cartoon format (automation/cartoon/CARTOON.md). postDates below only matter before everyDayFrom.",
-    "scheduler": "Abr, 29 Nov 2026: Metricool until it holds 20 posts in the calendar month (its free plan cap), then Buffer for the rest of that month (config buffer). plan_week.py plan-day sets item.scheduler."
+    "scheduler": "Abr, 2 Dec 2026: from postlytics.from every reel is scheduled through Postlytics (our own Instagram MCP server). Before that: Metricool until it holds 20 posts in the calendar month, then Buffer. plan_week.py plan-day sets item.scheduler."
   },
   "week": {
     "run": "Old weekly mode (plan_week.py plan), no longer used: Mon, Wed, Fri, Sat posts planned on Sunday",
@@ -175,6 +175,13 @@
     "minSlides": 3,
     "maxSlides": 6,
     "jpegQuality": 92
+  },
+  "postlytics": {
+    "from": "2026-12-03",
+    "account": "playkeralam",
+    "connector": "https://postlytics.playkeralam.workers.dev/mcp",
+    "dmKeywords": ["link", "ലിങ്ക്"],
+    "note": "Abr, 2 Dec 2026: Postlytics replaces Metricool and Buffer (no monthly cap). Tools ig_schedule_post, ig_get_post, ig_list_posts, ig_status. Metricool/Buffer are only a fallback when Postlytics is missing or fails twice."
   },
   "buffer": {
     "organizationId": "6b0c15740e0b62c514933aba",
