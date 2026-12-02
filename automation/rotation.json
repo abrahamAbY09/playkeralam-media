@@ -39,7 +39,7 @@
     "all-games"
   ],
   "cycle": 2,
-  "next": 1,
+  "next": 2,
   "history": [
     {
       "date": "2026-10-20",
@@ -585,6 +585,31 @@
         "model": "eleven_v4",
         "speaker": "sunaina",
         "credits": 426
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "reel",
+      "topic": "aadyam",
+      "format": "which-first",
+      "rotationIndex": 1,
+      "cycle": 2,
+      "run": "daily",
+      "metricoolUuid": "3505348216743741938",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7540170&openWithPostUuid=3505348216743741938",
+      "folder": "2026-12-02-aadyam-reel",
+      "title": "Aadyam cartoon reel: two film tickets race down a time track to their release years",
+      "scheduler": "metricool",
+      "look": {
+        "theme": "cartoon",
+        "world": "time-track race of film-ticket carts with year posts and a finish arch",
+        "mood": "playful"
+      },
+      "voice": {
+        "provider": "eleven",
+        "model": "eleven_v4",
+        "speaker": "sunaina",
+        "credits": 467
       }
     }
   ]
