@@ -13,8 +13,7 @@ Abr's choices (29 Nov 2026):
 - **Voice: ElevenLabs `eleven_v4`, the voice "Sunaina - Relatable Reels Creator"** (`config.json` voice.eleven.cast.sunaina,
   `8VTILyp3oibFrXwPpZJQ`), with audio tags where the read needs them. When credits run short, the **open-source Piper voice
   meera** reads the same lines (tags dropped). Credits reset on the 24th of each month.
-- **Scheduling: Postlytics** (from 3 Dec 2026; Abr, 2 Dec 2026), our own Instagram MCP server: no monthly cap, and it
-  DMs the game link to anyone who comments "link". `plan-day` says which in `item.scheduler`. Metricool (20 a month)
+- **Scheduling: Postlytics** (from 3 Dec 2026; Abr, 2 Dec 2026), our own Instagram MCP server: no monthly cap. `plan-day` says which in `item.scheduler`. Metricool (20 a month)
   then Buffer are only a fallback when Postlytics is missing or fails twice.
 - **No time limit.** Take as long and work as carefully as the reel needs. If it still can't be made properly, **skip the
   day**: post nothing, send a push notification saying what failed.
@@ -141,9 +140,9 @@ Work in `automation/work/<today>/<folder>/` (git-ignored); call it REEL below. T
     - `item.scheduler == "postlytics"`: call the Postlytics tool `ig_schedule_post` (its tools are named `ig_*`;
       ToolSearch `ig_schedule_post` if they are deferred) once with `account` "playkeralam", `type` "REEL",
       `mediaUrl` = the commit-pinned reel.mp4 link, `coverUrl` = the commit-pinned link of `<folder>/cover.jpg`,
-      `caption` = caption.txt exactly, `publishAt` "<today>T21:00:00+05:30", `shareToFeed` true, `aiGenerated` true,
-      `dm` {"keywords": config postlytics.dmKeywords, "message": "Here you go {username} 🎮 <the game's link, the same
-      link as the caption's link line>", "publicReply": "Sent you the link in DM 📩"}. The result must show
+      `caption` = caption.txt exactly, `publishAt` "<today>T21:00:00+05:30", `shareToFeed` true, `aiGenerated` true.
+      Don't pass `dm`: comment-to-DM is handled by Postlytics on its own for every post (its account rule), not by this
+      routine. The result must show
       `status` scheduled, preparing or ready and `publishAt` 21:00 IST; keep its post `id`. If it answers
       `status` failed or an error, read the error, fix what it says (caption limits, a link not yet live) and call it
       once more. If the Postlytics tools aren't in the session or it fails twice, fall back: Metricool (playbook step 5),

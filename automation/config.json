@@ -180,7 +180,6 @@
     "from": "2026-12-03",
     "account": "playkeralam",
     "connector": "https://postlytics.playkeralam.workers.dev/mcp",
-    "dmKeywords": ["link", "ലിങ്ക്"],
     "note": "Abr, 2 Dec 2026: Postlytics replaces Metricool and Buffer (no monthly cap). Tools ig_schedule_post, ig_get_post, ig_list_posts, ig_status. Metricool/Buffer are only a fallback when Postlytics is missing or fails twice."
   },
   "buffer": {
