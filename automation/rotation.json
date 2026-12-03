@@ -39,7 +39,7 @@
     "all-games"
   ],
   "cycle": 2,
-  "next": 2,
+  "next": 3,
   "history": [
     {
       "date": "2026-10-20",
@@ -610,6 +610,30 @@
         "model": "eleven_v4",
         "speaker": "sunaina",
         "credits": 467
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "reel",
+      "topic": "sat",
+      "format": "the-tharavad",
+      "rotationIndex": 2,
+      "cycle": 2,
+      "run": "daily",
+      "scheduler": "postlytics",
+      "postlyticsPostId": "p_ysuracrrcjfw",
+      "folder": "2026-12-03-sat-reel",
+      "title": "SAT! cartoon promo: race to the chalk wall, the nadumuttam tharavad, almirah/pathayam/haystack, 65 hiding spots, 10 players, online rooms",
+      "look": {
+        "theme": "cartoon",
+        "world": "tharavad compound with nadumuttam, chalk SAT wall, haystack, well, mango swing",
+        "mood": "playful"
+      },
+      "voice": {
+        "provider": "eleven",
+        "model": "eleven_v4",
+        "speaker": "sunaina",
+        "credits": 461
       }
     }
   ]
