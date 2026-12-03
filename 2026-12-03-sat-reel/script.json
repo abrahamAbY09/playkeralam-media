@@ -1,0 +1,145 @@
+{
+ "game": "sat",
+ "date": "2026-12-03",
+ "folder": "2026-12-03-sat-reel",
+ "fps": 30,
+ "sourceFrames": 1077,
+ "lead": 0.06,
+ "gap": 0.45,
+ "tail": 2.0,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "playful"
+ },
+ "opener": {
+  "line": 10,
+  "fromPause": 0,
+  "frames": [
+   990,
+   1070
+  ]
+ },
+ "events": {
+  "race": 0,
+  "whoosh1": 87,
+  "tick1": 200,
+  "tick2": 213,
+  "tick3": 226,
+  "tick4": 239,
+  "scatter": 248,
+  "crane": 304,
+  "almirah": 415,
+  "lid": 441,
+  "hay": 467,
+  "pins": 489,
+  "pins_end": 543,
+  "creak": 604,
+  "found": 612,
+  "slap": 676,
+  "sat": 694,
+  "players": 733,
+  "bots": 779,
+  "gate": 830,
+  "join1": 846,
+  "join2": 858,
+  "join3": 870,
+  "golden": 912,
+  "card": 956,
+  "end": 1077
+ },
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 87,
+   "shot": "hook: race to the chalk SAT wall",
+   "en": "Spotted? RACE to the wall!",
+   "ml": "[dramatically] കണ്ടുപിടിച്ചു! ഇനി ചുമരിലേക്ക് ഓട്!",
+   "anchors": []
+  },
+  {
+   "n": 2,
+   "f0": 87,
+   "f1": 192,
+   "shot": "crane up over the tharavad compound",
+   "en": "Childhood SAT... now in 3D!",
+   "ml": "നമ്മുടെ പഴയ സാറ്റ് കളി, ഇപ്പോ ത്രീഡിയിൽ!",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 192,
+   "f1": 304,
+   "shot": "seeker counts at wall, kids scatter",
+   "en": "One counts. Everyone hides!",
+   "ml": "ഒരാൾ ചുമരിൽ എണ്ണും, ബാക്കി എല്ലാരും ഒളിക്കും!",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 304,
+   "f1": 391,
+   "shot": "crane down into the nadumuttam",
+   "en": "Nadumuttam. Two-storey tharavad!",
+   "ml": "നടുമുറ്റമുള്ള രണ്ടുനില തറവാട്!",
+   "anchors": []
+  },
+  {
+   "n": 5,
+   "f0": 391,
+   "f1": 552,
+   "shot": "hiding: almirah, pathayam, haystack",
+   "en": "Almirah. Pathayam. Haystack. 65 hiding spots!",
+   "ml": "അലമാര, പത്തായം, വൈക്കോൽക്കൂന... അറുപത്തഞ്ച് ഒളിയിടങ്ങൾ!",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 552,
+   "f1": 639,
+   "shot": "seeker creeps, almirah door swings open",
+   "en": "But the seeker opens them!",
+   "ml": "[whispers] പക്ഷേ, എണ്ണിയവൻ തുറന്നു നോക്കും...",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 639,
+   "f1": 730,
+   "shot": "race, slap the wall, SAT!",
+   "en": "Touch the wall first. Shout SAT!",
+   "ml": "[excited] ആദ്യം ചുമരിൽ തൊട്ട്, സാറ്റ് വിളിക്കണം!",
+   "anchors": []
+  },
+  {
+   "n": 8,
+   "f0": 730,
+   "f1": 829,
+   "shot": "ten kids line up, bots pop in",
+   "en": "Up to 10 players. Bots fill in!",
+   "ml": "പത്തു പേർ വരെ, ആളില്ലെങ്കിൽ ബോട്ടുകൾ!",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 829,
+   "f1": 912,
+   "shot": "friends join online room, mango swing",
+   "en": "Online rooms with friends!",
+   "ml": "കൂട്ടുകാരെ വിളിച്ച് ഓൺലൈൻ റൂമിൽ കളിക്കാം!",
+   "anchors": []
+  },
+  {
+   "n": 10,
+   "f0": 912,
+   "f1": 1077,
+   "shot": "golden wide, end card",
+   "en": "Where would YOU hide?",
+   "ml": "[curious] നീ എവിടെ ഒളിക്കും? [excited] സാറ്റ്, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": []
+  }
+ ]
+}
