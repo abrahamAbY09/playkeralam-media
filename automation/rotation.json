@@ -39,7 +39,7 @@
     "all-games"
   ],
   "cycle": 2,
-  "next": 3,
+  "next": 4,
   "history": [
     {
       "date": "2026-10-20",
@@ -634,6 +634,30 @@
         "model": "eleven_v4",
         "speaker": "sunaina",
         "credits": 461
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "reel",
+      "topic": "general:streaks",
+      "format": "streaks",
+      "rotationIndex": 3,
+      "cycle": 2,
+      "run": "daily",
+      "scheduler": "postlytics",
+      "postlyticsPostId": "p_y0mxsv3xfz6t",
+      "folder": "2026-12-04-streaks-reel",
+      "title": "Daily streaks cartoon promo: the night Pooram ground, five stalls and lamps, Vaakku's streak awards (Chiraath, Nilavilakku, Chundan vallam, Gajarajan)",
+      "look": {
+        "theme": "cartoon",
+        "world": "the night Pooram ground (five daily-game stalls with lamps), the Vaakku awards stage, a snake-boat river, a caparisoned elephant at the festival gate",
+        "mood": "festive"
+      },
+      "voice": {
+        "provider": "eleven",
+        "model": "eleven_v4",
+        "speaker": "sunaina",
+        "credits": 440
       }
     }
   ]
