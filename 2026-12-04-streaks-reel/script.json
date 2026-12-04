@@ -1,0 +1,193 @@
+{
+ "game": null,
+ "topic": "general:streaks",
+ "date": "2026-12-04",
+ "folder": "2026-12-04-streaks-reel",
+ "fps": 30,
+ "sourceFrames": 1029,
+ "lead": 0.06,
+ "gap": 0.5,
+ "tail": 2.2,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "festive"
+ },
+ "opener": {
+  "line": 10,
+  "fromPause": 0
+ },
+ "events": {
+  "gust": 40,
+  "out": 60,
+  "zero": 64,
+  "crane": 100,
+  "signs": 120,
+  "streaks": 154,
+  "tick1": 206,
+  "tick2": 214,
+  "tick3": 222,
+  "midnight": 228,
+  "new": 246,
+  "done": 300,
+  "lamp1": 334,
+  "lamp2": 395,
+  "lamp3": 402,
+  "lamp4": 409,
+  "lamp5": 416,
+  "confetti": 423,
+  "cut_awards": 466,
+  "curtain": 528,
+  "chiraath": 602,
+  "nilavilakku": 630,
+  "cut_river": 688,
+  "boat": 743,
+  "cut_gate": 790,
+  "elephant": 844,
+  "cut_end": 887,
+  "card": 930,
+  "end": 1029
+ },
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 100,
+   "shot": "hook: wind blows out a big chiraath",
+   "en": "Miss ONE day... streak GONE!",
+   "ml": "[dramatically] ഒരു ദിവസം മിസ്സായാൽ... സ്ട്രീക്ക് പോയി!",
+   "anchors": [
+    {
+     "frame": 60,
+     "pause": 0,
+     "off": -0.04
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "f0": 100,
+   "f1": 203,
+   "shot": "crane up over the night Pooram ground, five stalls",
+   "en": "5 daily games. 5 streaks!",
+   "ml": "അഞ്ച് ഡെയിലി ഗെയിമുകൾ, അഞ്ച് സ്ട്രീക്കുകൾ!",
+   "anchors": [
+    {
+     "frame": 154,
+     "pause": 0,
+     "off": -0.04
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "f0": 203,
+   "f1": 286,
+   "shot": "clock tower strikes 00:00, stalls flip NEW",
+   "en": "New games every midnight!",
+   "ml": "എല്ലാ അർദ്ധരാത്രിയും പുതിയ കളികൾ!",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 286,
+   "f1": 381,
+   "shot": "first lamp ignites in front of a stall",
+   "en": "Finish one... a lamp lights!",
+   "ml": "ഒരു കളി തീർത്താൽ, ഒരു വിളക്ക് തെളിയും!",
+   "anchors": [
+    {
+     "frame": 334,
+     "pause": 0,
+     "off": -0.04
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "f0": 381,
+   "f1": 466,
+   "shot": "lamps 2-5 light, confetti and fireworks",
+   "en": "All five? CONFETTI!",
+   "ml": "[excited] അഞ്ചും തീർത്താൽ... കോൺഫെറ്റി!",
+   "anchors": [
+    {
+     "frame": 423,
+     "pause": 0,
+     "off": -0.04
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "f0": 466,
+   "f1": 575,
+   "shot": "glide to the Vaakku stall, award pedestals",
+   "en": "And Vaakku gives AWARDS!",
+   "ml": "[mischievously] വാക്കിൽ, സ്ട്രീക്കിന് അവാർഡുമുണ്ട്!",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 575,
+   "f1": 688,
+   "shot": "chiraath pops up, nilavilakku rises",
+   "en": "3 days: Chiraath. 10: Nilavilakku!",
+   "ml": "മൂന്നു ദിവസം ചിരാത്, പത്തു ദിവസം നിലവിളക്ക്!",
+   "anchors": [
+    {
+     "frame": 630,
+     "pause": 0,
+     "off": -0.05
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "f0": 688,
+   "f1": 790,
+   "shot": "snake boat glides along the river",
+   "en": "50 days: Chundan vallam!",
+   "ml": "അമ്പത് ദിവസം തികച്ചാൽ, ചുണ്ടൻ വള്ളം!",
+   "anchors": [
+    {
+     "frame": 743,
+     "pause": 0,
+     "off": -0.04
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "f0": 790,
+   "f1": 887,
+   "shot": "caparisoned elephant steps through the arch",
+   "en": "100 days... GAJARAJAN!",
+   "ml": "[dramatically] നൂറു ദിവസം... ഗജരാജൻ!",
+   "anchors": [
+    {
+     "frame": 844,
+     "pause": 0,
+     "off": -0.04
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "f0": 887,
+   "f1": 1029,
+   "shot": "golden wide, end card",
+   "en": "What's YOUR streak?",
+   "ml": "[curious] നിന്റെ സ്ട്രീക്ക് എത്ര? [excited] പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": [
+    {
+     "frame": 930,
+     "pause": 0,
+     "off": -0.04
+    }
+   ]
+  }
+ ]
+}
