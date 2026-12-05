@@ -1,0 +1,210 @@
+{
+ "game": "antakshari",
+ "topic": "antakshari",
+ "date": "2026-12-05",
+ "folder": "2026-12-05-antakshari-reel",
+ "fps": 30,
+ "sourceFrames": 1079,
+ "lead": 0.06,
+ "gap": 0.4,
+ "tail": 2.0,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "playful"
+ },
+ "opener": {
+  "line": 10,
+  "fromPause": 0,
+  "frames": [
+   990,
+   1072
+  ]
+ },
+ "events": {
+  "spin": 0,
+  "stop": 40,
+  "drift": 20,
+  "tap": 147,
+  "sink": 150,
+  "pop1": 212,
+  "pop2": 215,
+  "pop3": 218,
+  "medal1": 256,
+  "medal2": 268,
+  "medal3": 280,
+  "cut_board": 313,
+  "type0": 368,
+  "type7": 389,
+  "stamp": 400,
+  "lift": 420,
+  "land": 483,
+  "next": 490,
+  "cut_ends": 506,
+  "chip1": 509,
+  "pan1": 522,
+  "chip2": 542,
+  "pan2": 556,
+  "chip3": 576,
+  "dusk": 595,
+  "trap": 641,
+  "turnx": 670,
+  "spot": 696,
+  "x0": 702,
+  "poof": 749,
+  "crane": 783,
+  "count_end": 878,
+  "end_flash": 907,
+  "card": 950,
+  "end": 1079
+ },
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 121,
+   "shot": "hook: the letter wheel's M car swings, empty rafts with ? drift",
+   "en": "Antakshari. Letter M... mind BLANK!",
+   "ml": "[dramatically] അന്താക്ഷരിയിൽ എം... ഒരു പടവും കിട്ടുന്നില്ല!",
+   "anchors": [
+    {
+     "frame": 40,
+     "pause": 0,
+     "off": -0.04
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "f0": 121,
+   "f1": 230,
+   "shot": "wheel spins and stops on M, title rafts pop up",
+   "en": "Tap a letter. Films appear!",
+   "ml": "ഒരക്ഷരം തൊട്ടാൽ, അതിൽ തുടങ്ങുന്ന പടങ്ങൾ റെഡി!",
+   "anchors": [
+    {
+     "frame": 147,
+     "at": 0.8
+    },
+    {
+     "frame": 212,
+     "pause": 1,
+     "off": -0.04
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "f0": 230,
+   "f1": 313,
+   "shot": "rafts rank 1-2-3",
+   "en": "Best known first!",
+   "ml": "അതും, ഫേമസായത് ആദ്യം!",
+   "anchors": [
+    {
+     "frame": 256,
+     "pause": 0,
+     "off": -0.04
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "f0": 313,
+   "f1": 397,
+   "shot": "typing board on the bank types KIREEDAM",
+   "en": "They said Kireedam? Type it!",
+   "ml": "[mischievously] അവർ കിരീടം പറഞ്ഞോ? ടൈപ്പ് ചെയ്യൂ!",
+   "anchors": [
+    {
+     "frame": 368,
+     "pause": 0,
+     "off": -0.04
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "f0": 397,
+   "f1": 506,
+   "shot": "last letter M leaps to the wheel, SAID stamp",
+   "en": "Jumps to its last letter: M!",
+   "ml": "നേരെ അവസാന അക്ഷരത്തിലേക്ക് ചാടും: എം!",
+   "anchors": [
+    {
+     "frame": 420,
+     "at": 0.72
+    },
+    {
+     "frame": 483,
+     "pause": 0,
+     "off": -0.04
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "f0": 506,
+   "f1": 595,
+   "shot": "each raft's last letter glows, ENDS IN chips",
+   "en": "See what each one ends in!",
+   "ml": "ഓരോന്നും ഏതക്ഷരത്തിൽ തീരുമെന്നും കാണാം!",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 595,
+   "f1": 689,
+   "shot": "dusk: Q and Z cars glow red, 6 and 7",
+   "en": "Trap them: Hardest to follow!",
+   "ml": "എതിരാളിയെ കുടുക്കാൻ, ഹാർഡസ്റ്റ് ടു ഫോളോ!",
+   "anchors": [
+    {
+     "frame": 641,
+     "pause": 0,
+     "off": -0.04
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "f0": 689,
+   "f1": 783,
+   "shot": "the X car: empty, cobweb, 0",
+   "en": "ZERO films start with X!",
+   "ml": "[surprised] എക്സിൽ തുടങ്ങുന്ന ഒരു മലയാള പടവുമില്ല!",
+   "anchors": [
+    {
+     "frame": 698,
+     "at": 0.24
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "f0": 783,
+   "f1": 907,
+   "shot": "crane up: river of title boards to the horizon",
+   "en": "6,176 Malayalam films!",
+   "ml": "ആറായിരത്തി ഒരുനൂറ്റി എഴുപത്തിയാറ് മലയാള സിനിമകൾ!",
+   "anchors": []
+  },
+  {
+   "n": 10,
+   "f0": 907,
+   "f1": 1079,
+   "shot": "dusk wide of the lit wheel, end card",
+   "en": "Who wins tonight?",
+   "ml": "[curious] ഇന്ന് ആര് ജയിക്കും? [excited] അന്താക്ഷരി, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": [
+    {
+     "frame": 950,
+     "pause": 0,
+     "off": -0.12
+    }
+   ]
+  }
+ ]
+}
