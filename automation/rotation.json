@@ -39,7 +39,7 @@
     "all-games"
   ],
   "cycle": 2,
-  "next": 4,
+  "next": 5,
   "history": [
     {
       "date": "2026-10-20",
@@ -658,6 +658,30 @@
         "model": "eleven_v4",
         "speaker": "sunaina",
         "credits": 440
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "reel",
+      "topic": "antakshari",
+      "format": "letter-challenge",
+      "rotationIndex": 4,
+      "cycle": 2,
+      "run": "daily",
+      "scheduler": "postlytics",
+      "postlyticsPostId": "p_cseqr4cc3dfd",
+      "folder": "2026-12-05-antakshari-reel",
+      "title": "Antakshari cartoon promo: the letter wheel stops on M, best-known films first, type Kireedam and its last M leaps to the wheel, ends-in chips, Q/Z traps, no film starts with X, 6,176 films",
+      "look": {
+        "theme": "cartoon",
+        "world": "a letter Ferris wheel (A-Z cars) on a backwater bank with title-board rafts, golden hour to dusk",
+        "mood": "playful"
+      },
+      "voice": {
+        "provider": "eleven",
+        "model": "eleven_v4",
+        "speaker": "sunaina",
+        "credits": 463
       }
     }
   ]
