@@ -39,7 +39,7 @@
     "all-games"
   ],
   "cycle": 2,
-  "next": 5,
+  "next": 6,
   "history": [
     {
       "date": "2026-10-20",
@@ -682,6 +682,30 @@
         "model": "eleven_v4",
         "speaker": "sunaina",
         "credits": 463
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "reel",
+      "topic": "ashwamedham",
+      "format": "challenge",
+      "rotationIndex": 5,
+      "cycle": 2,
+      "run": "daily",
+      "scheduler": "postlytics",
+      "postlyticsPostId": "p_r7sys516w6i2",
+      "folder": "2026-12-06-ashwamedham-reel",
+      "title": "Ashwamedham cartoon promo: the horse host and a field of 6,656 film boards; a real engine run names Manichitrathazhu",
+      "look": {
+        "theme": "cartoon",
+        "world": "sunset field of 6,656 film title boards around the horse host's quiz dais, giant gold question mark, twilight ghost reveal",
+        "mood": "playful"
+      },
+      "voice": {
+        "provider": "eleven",
+        "model": "eleven_v4",
+        "speaker": "sunaina",
+        "credits": 458
       }
     }
   ]
