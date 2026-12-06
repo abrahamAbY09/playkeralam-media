@@ -1,0 +1,221 @@
+{
+ "game": "ashwamedham",
+ "topic": "ashwamedham",
+ "date": "2026-12-06",
+ "folder": "2026-12-06-ashwamedham-reel",
+ "fps": 30,
+ "sourceFrames": 1139,
+ "lead": 0.06,
+ "gap": 0.35,
+ "tail": 2.0,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "playful"
+ },
+ "opener": {
+  "line": 10,
+  "fromPause": 1,
+  "frames": [
+   1046,
+   1127
+  ]
+ },
+ "events": {
+  "wink": 80,
+  "crane": 118,
+  "glow": 246,
+  "yes": 285,
+  "no": 304,
+  "notsure": 327,
+  "cheer": 353,
+  "q1": 386,
+  "q2": 413,
+  "q3": 422,
+  "q4": 429,
+  "q5": 434,
+  "q6": 440,
+  "q7": 470,
+  "q8": 490,
+  "slip": 522,
+  "undo": 551,
+  "ghost": 612,
+  "boo": 652,
+  "heroes": 671,
+  "meter": 712,
+  "flip": 791,
+  "x1": 846,
+  "x2": 860,
+  "x3": 874,
+  "win": 916,
+  "rise": 966,
+  "card": 1012,
+  "end": 1139
+ },
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 114,
+   "shot": "hook: horse host on the dais, sly, winks and points",
+   "en": "Think of ANY Malayalam film. I'll name it!",
+   "ml": "[mischievously] ഒരു മലയാള സിനിമ മനസ്സിൽ കരുതൂ. ഞാൻ പറയും!",
+   "anchors": [
+    {
+     "frame": 80,
+     "pause": 0,
+     "off": -0.04
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "f0": 114,
+   "f1": 222,
+   "shot": "crane up over 6,656 film boards, counter",
+   "en": "I know 6,656 films!",
+   "ml": "ആറായിരത്തി അറുനൂറ്റി അമ്പത്തിയാറ് പടങ്ങൾ അറിയാം!",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 222,
+   "f1": 283,
+   "shot": "no-ratings board lights up",
+   "en": "Even ones with NO ratings!",
+   "ml": "റേറ്റിങ് ഇല്ലാത്തവ പോലും!",
+   "anchors": [
+    {
+     "frame": 246,
+     "at": 0.64
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "f0": 283,
+   "f1": 382,
+   "shot": "YES/NO/NOT SURE buttons press",
+   "en": "YES. NO. NOT SURE. That's it!",
+   "ml": "അതെ, അല്ല, അറിയില്ല. അത്ര മതി!",
+   "anchors": [
+    {
+     "frame": 304,
+     "pause": 0,
+     "off": -0.04
+    },
+    {
+     "frame": 327,
+     "at": 1.52
+    },
+    {
+     "frame": 353,
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "f0": 382,
+   "f1": 514,
+   "shot": "answers knock boards over (real counts)",
+   "en": "Year. Actor. Director. The list SHRINKS!",
+   "ml": "വർഷം, നടൻ, ഡയറക്ടർ... ലിസ്റ്റ് ചുരുങ്ങും!",
+   "anchors": [
+    {
+     "frame": 413,
+     "at": 1.04
+    },
+    {
+     "frame": 440,
+     "at": 1.84
+    },
+    {
+     "frame": 476,
+     "at": 3.12
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "f0": 514,
+   "f1": 593,
+   "shot": "a slip knocks a board over, UNDO stands it up",
+   "en": "Slipped? Just hit UNDO.",
+   "ml": "തെറ്റിയോ? [whispers] അൺഡു അടിച്ചാൽ മതി.",
+   "anchors": [
+    {
+     "frame": 551,
+     "pause": 0,
+     "off": -0.02
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "f0": 593,
+   "f1": 710,
+   "shot": "twilight ghost, all fall, 3 big boards rise",
+   "en": "A ghost in the story? YES! Only 3 left!",
+   "ml": "കഥയിൽ പ്രേതമുണ്ടോ? അതെ! ഇനി മൂന്നെണ്ണം!",
+   "anchors": [
+    {
+     "frame": 612,
+     "at": 0.72
+    },
+    {
+     "frame": 652,
+     "at": 1.92
+    },
+    {
+     "frame": 671,
+     "at": 2.56
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "f0": 710,
+   "f1": 835,
+   "shot": "sure-meter past 80%, board flips MANICHITRATHAZHU 1993",
+   "en": "80% sure? MANICHITRATHAZHU!",
+   "ml": "എൺപത് ശതമാനം ഉറപ്പായാൽ... [dramatically] മണിച്ചിത്രത്താഴ്!",
+   "anchors": [
+    {
+     "frame": 791,
+     "at": 2.72
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "f0": 835,
+   "f1": 960,
+   "shot": "three X stamps, horse gives up: YOU WIN",
+   "en": "Three wrong names? YOU WIN!",
+   "ml": "മൂന്ന് പേര് തെറ്റിയാൽ? [laughs] നിങ്ങൾ ജയിച്ചു!",
+   "anchors": [
+    {
+     "frame": 916,
+     "at": 2.8
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "f0": 960,
+   "f1": 1139,
+   "shot": "can you beat me, field rises, crane, end card",
+   "en": "Can you beat me?",
+   "ml": "[curious] എന്നെ തോൽപ്പിക്കാമോ? [excited] അശ്വമേധം, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": [
+    {
+     "frame": 1012,
+     "at": 1.82
+    }
+   ]
+  }
+ ]
+}
