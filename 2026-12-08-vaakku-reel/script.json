@@ -1,0 +1,146 @@
+{
+ "game": "vaakku",
+ "date": "2026-12-08",
+ "folder": "2026-12-08-vaakku-reel",
+ "fps": 30,
+ "sourceFrames": 1081,
+ "lead": 0.06,
+ "gap": 0.15,
+ "tail": 1.1,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "playful"
+ },
+ "opener": {
+  "line": 10,
+  "fromPause": 0,
+  "frames": [
+   991,
+   1071
+  ]
+ },
+ "events": {
+  "land0": 2,
+  "rows": 36,
+  "q": 72,
+  "demo": 94.2,
+  "kka": 162.4,
+  "type1": 226.5,
+  "flip1": 261.0,
+  "hop": 300.1,
+  "slide": 347.4,
+  "laugh": 395.7,
+  "poof": 474.6,
+  "type2": 545.1,
+  "flip2": 581.1,
+  "keys": 633.1,
+  "kappal": 677.7,
+  "horn": 689.7,
+  "midnight": 699.6,
+  "chime12": 739.6,
+  "reset": 725.6,
+  "win1": 777.9,
+  "win2": 791.9,
+  "win3": 805.9,
+  "lamp": 831.9,
+  "hundred": 863.1,
+  "ele": 887.5,
+  "q2": 925.6,
+  "end": 977.9
+ },
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 92.4,
+   "shot": "hook: tiles rain into the board",
+   "en": "One word. Six tries. Can you?",
+   "ml": "[excited] ഒരു വാക്ക്. ആറ് ചാൻസ്. പറ്റുമോ?",
+   "anchors": []
+  },
+  {
+   "n": 2,
+   "f0": 92.4,
+   "f1": 195.9,
+   "shot": "demo tile ka -> kka",
+   "en": "One letter per box. Even conjuncts!",
+   "ml": "ഒരു കളത്തിൽ ഒരക്ഷരം. കൂട്ടക്ഷരം പോലും!",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 195.9,
+   "f1": 286.5,
+   "shot": "row 1 pavizham, one yellow",
+   "en": "First try: Pavizham... one yellow!",
+   "ml": "ആദ്യം, പവിഴം... ഒരു മഞ്ഞ!",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 286.5,
+   "f1": 393.9,
+   "shot": "yellow tile hops to its real box",
+   "en": "Yellow: right letter, wrong box.",
+   "ml": "മഞ്ഞ: അക്ഷരമുണ്ട്, പക്ഷേ വേറെ കളത്തിൽ.",
+   "anchors": []
+  },
+  {
+   "n": 5,
+   "f0": 393.9,
+   "f1": 518.4,
+   "shot": "grey letters poof",
+   "en": "Grey? Not in the word at all!",
+   "ml": "[laughs] ചാരനിറം? ആ അക്ഷരമേ ഇല്ല!",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 518.4,
+   "f1": 627.3,
+   "shot": "row 2 kadal, two greens",
+   "en": "Then Kadal... two greens!",
+   "ml": "പിന്നെ, കടൽ... [excited] രണ്ട് പച്ച!",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 627.3,
+   "f1": 697.8,
+   "shot": "English keys k-a-p-p-a-l, all green, ship sails in",
+   "en": "Type in English too: kappal!",
+   "ml": "ഇംഗ്ലീഷിലും ടൈപ്പ് ചെയ്യാം: കപ്പൽ!",
+   "anchors": []
+  },
+  {
+   "n": 8,
+   "f0": 697.8,
+   "f1": 770.1,
+   "shot": "midnight time-lapse, board clears",
+   "en": "A new word every midnight.",
+   "ml": "എല്ലാ അർദ്ധരാത്രിയും പുതിയ വാക്ക്.",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 770.1,
+   "f1": 919.8,
+   "shot": "three green rows, chiraath lights, 100, Gajarajan lands",
+   "en": "3 wins in a row: Chiraath! 100? Gajarajan!",
+   "ml": "തുടർച്ചയായി മൂന്നു ജയം: ചിരാത്. നൂറ്? ഗജരാജൻ!",
+   "anchors": []
+  },
+  {
+   "n": 10,
+   "f0": 919.8,
+   "f1": 1080.6,
+   "shot": "pull back, question, end card",
+   "en": "How many tries do you need?",
+   "ml": "[curious] നിങ്ങൾക്ക് എത്ര ചാൻസ് വേണം? [excited] വാക്ക്, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": []
+  }
+ ]
+}
