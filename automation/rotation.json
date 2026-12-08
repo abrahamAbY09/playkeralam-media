@@ -39,7 +39,7 @@
     "all-games"
   ],
   "cycle": 2,
-  "next": 6,
+  "next": 7,
   "history": [
     {
       "date": "2026-10-20",
@@ -706,6 +706,30 @@
         "model": "eleven_v4",
         "speaker": "sunaina",
         "credits": 458
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "reel",
+      "topic": "vaakku",
+      "format": "streak-awards",
+      "rotationIndex": 6,
+      "cycle": 2,
+      "run": "daily",
+      "scheduler": "postlytics",
+      "postlyticsPostId": "p_a5ppbgdxb3fv",
+      "folder": "2026-12-08-vaakku-reel",
+      "title": "Vaakku cartoon promo: a giant Vaakku board on a Kerala beach; Sunday's word No. 75 solved pavizham -> kadal -> kappal (typed in English), a ship sails in, midnight reset, chiraath and Gajarajan",
+      "look": {
+        "theme": "cartoon",
+        "world": "giant Vaakku board on a Kerala beach, day to midnight, ship and Gajarajan",
+        "mood": "playful"
+      },
+      "voice": {
+        "provider": "eleven",
+        "model": "eleven_v4",
+        "speaker": "sunaina",
+        "credits": 0
       }
     }
   ]
