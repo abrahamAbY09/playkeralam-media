@@ -1,0 +1,196 @@
+{
+ "_about": "First Look launch reel (Game of the Week), 9 Dec 2026. Voice: the open-source Piper voice Meera (Abr's choice for this reel).",
+ "game": "firstlook",
+ "date": "2026-12-09",
+ "folder": "2026-12-09-firstlook-reel",
+ "fps": 30,
+ "sourceFrames": 1207,
+ "lead": 0.06,
+ "gap": 0.3,
+ "tail": 1.4,
+ "voice": {
+  "speaker": "meera",
+  "provider": "piper"
+ },
+ "music": {
+  "mood": "festive"
+ },
+ "opener": {
+  "line": 10,
+  "fromPause": 0,
+  "frames": [
+   893,
+   975
+  ]
+ },
+ "events": {
+  "banner_down": 0,
+  "fw1": 4,
+  "fw2": 22,
+  "fw3": 44,
+  "fw4": 70,
+  "fw5": 96,
+  "banner_up": 120,
+  "letters": 156,
+  "l0": 156,
+  "l1": 161,
+  "l2": 166,
+  "l3": 171,
+  "l4": 176,
+  "l5": 181,
+  "l6": 186,
+  "l7": 191,
+  "l8": 196,
+  "letters_done": 200,
+  "case1": 216,
+  "case2": 225,
+  "case3": 234,
+  "case4": 243,
+  "case5": 251,
+  "whip": 256,
+  "case6": 276,
+  "case7": 287,
+  "case8": 298,
+  "case9": 309,
+  "case10": 319,
+  "tick1": 371,
+  "tick2": 397,
+  "tick3": 423,
+  "rewind": 441,
+  "drop1": 481,
+  "drop2": 507,
+  "drop3": 533,
+  "rise": 562,
+  "rise_land": 598,
+  "stamp1": 676,
+  "stamp2": 712,
+  "press": 780,
+  "sent": 790,
+  "plane0": 790,
+  "plane1": 795,
+  "plane2": 800,
+  "plane3": 805,
+  "bubble0": 812,
+  "bubble1": 817,
+  "bubble2": 822,
+  "bubble3": 827,
+  "you": 893,
+  "tag": 905,
+  "flash1": 925,
+  "flash2": 934,
+  "flash3": 944,
+  "flash4": 953,
+  "flash5": 963,
+  "fw6": 1004,
+  "fw7": 1032,
+  "fw8": 1062,
+  "end": 1083,
+  "fw9": 1100,
+  "fw10": 1140,
+  "fw11": 1178
+ },
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 117,
+   "shot": "hook: banner drops over the night cinema, fireworks",
+   "en": "Our first WEEKLY CHALLENGE is live!",
+   "ml": "ഇതാ, പ്ലേ കേരളത്തിലെ ആദ്യത്തെ വീക്ക്ലി ചലഞ്ച്!",
+   "anchors": []
+  },
+  {
+   "n": 2,
+   "f0": 117,
+   "f1": 203,
+   "shot": "marquee bulbs spell FIRST LOOK",
+   "en": "This week: FIRST LOOK!",
+   "ml": "ഈ ആഴ്ചയിലെ കളി... ഫസ്റ്റ് ലുക്ക്!",
+   "anchors": [
+    {
+     "frame": 160,
+     "pause": 0,
+     "off": -0.06
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "f0": 203,
+   "f1": 325,
+   "shot": "ten blurred posters slide along the hoarding",
+   "en": "Ten film posters. All blurred.",
+   "ml": "പത്ത് സിനിമാ പോസ്റ്ററുകൾ, ആദ്യം എല്ലാം മങ്ങിയത്.",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 325,
+   "f1": 439,
+   "shot": "timer bar fills, poster clears a step each time",
+   "en": "Every 4 seconds... a bit clearer.",
+   "ml": "ഓരോ നാല് സെക്കൻഡിലും അത് കുറച്ചുകൂടി തെളിയും.",
+   "anchors": []
+  },
+  {
+   "n": 5,
+   "f0": 439,
+   "f1": 558,
+   "shot": "points board 10 -> 9 -> 8 as it clears",
+   "en": "Name it early: 10 points! Wait, and it drops.",
+   "ml": "നേരത്തെ പറഞ്ഞാൽ പത്ത് പോയിന്റ്, വൈകിയാൽ കുറയും!",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 558,
+   "f1": 644,
+   "shot": "scoreboard tower rises, 50 rows",
+   "en": "Top 50 make the leaderboard!",
+   "ml": "ടോപ് അമ്പത് പേർ ലീഡർബോർഡിൽ കയറും!",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 644,
+   "f1": 744,
+   "shot": "ticket 1 stamped COUNTS, ticket 2 FOR FUN",
+   "en": "But only your FIRST game counts!",
+   "ml": "പക്ഷേ, ആദ്യത്തെ കളി മാത്രമേ കണക്കാക്കൂ!",
+   "anchors": []
+  },
+  {
+   "n": 8,
+   "f0": 744,
+   "f1": 873,
+   "shot": "giant phone score card, shares fly to friends' phones",
+   "en": "Share your score. Flex on friends!",
+   "ml": "സ്കോർ ഷെയർ ചെയ്ത്, ഫ്രണ്ട്സിന് മുന്നിൽ ഗമ കാണിക്ക്!",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 873,
+   "f1": 992,
+   "shot": "top row glows, @YOU tag, camera flashes",
+   "en": "Lead the board? We'll tag you here!",
+   "ml": "മുന്നിലെത്തിയാൽ, ഇൻസ്റ്റയിൽ ഞങ്ങൾ ടാഗ് ചെയ്യും!",
+   "anchors": []
+  },
+  {
+   "n": 10,
+   "f0": 992,
+   "f1": 1207,
+   "shot": "pull back to the cinema, end card",
+   "en": "Can you name the blur?",
+   "ml": "മങ്ങിയ പോസ്റ്റർ കണ്ട് സിനിമ പറയാമോ? ഫസ്റ്റ് ലുക്ക്, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": [
+    {
+     "frame": 1083,
+     "pause": 0,
+     "off": -0.08
+    }
+   ]
+  }
+ ]
+}
