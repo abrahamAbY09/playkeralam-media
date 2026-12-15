@@ -1,0 +1,125 @@
+{
+ "game": "ezhuthachan",
+ "date": "2026-12-15",
+ "folder": "2026-12-15-ezhuthachan-reel",
+ "fps": 30,
+ "sourceFrames": 700,
+ "lead": 0.06,
+ "gap": 0.22,
+ "tail": 1.2,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "festive"
+ },
+ "opener": {
+  "line": 9,
+  "fromPause": 0
+ },
+ "events": {
+  "bubbles": 6,
+  "pullback": 50,
+  "towers": 110,
+  "rise": 172,
+  "splash": 190,
+  "burst": 215,
+  "knock": 224,
+  "orbit": 265,
+  "tok_start": 330,
+  "wok": 400,
+  "whip": 428,
+  "pull": 444,
+  "cap0": 462,
+  "cap7": 508,
+  "confetti": 515,
+  "end": 585
+ },
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 105,
+   "en": "AN AMERICAN TREND…|ABSOLUTE WASHINGTON!",
+   "ml": "[dramatically] ഒരു അമേരിക്കൻ ട്രെൻഡ്... അബ്സൊല്യൂട്ട് വാഷിംഗ്ടൺ!",
+   "anchors": [],
+   "shot": "W bots on North America flood comments; pull back to a world of W flags"
+  },
+  {
+   "n": 2,
+   "f0": 105,
+   "f1": 160,
+   "en": "WASHINGTON IN EVERY COMMENT",
+   "ml": "എല്ലാ കമന്റിലും വാഷിംഗ്ടൺ!",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 160,
+   "f1": 215,
+   "en": "THEN MALAYALIS SHOWED UP…",
+   "ml": "[mischievously] അപ്പോ മലയാളി ഇറങ്ങി...",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 215,
+   "f1": 265,
+   "en": "ABSOLUTE|EZHUTHACHAN!",
+   "ml": "[excited] അബ്സൊല്യൂട്ട് എഴുത്തച്ഛൻ!",
+   "anchors": []
+  },
+  {
+   "n": 5,
+   "f0": 265,
+   "f1": 325,
+   "en": "NOW THE WAR IS YOURS",
+   "ml": "ഇനി ആ യുദ്ധം നിങ്ങളുടെ കയ്യിൽ.",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 325,
+   "f1": 400,
+   "en": "8 REGIONS. 8 LITTLE GAMES.",
+   "ml": "എട്ട് മേഖല, എട്ട് കുഞ്ഞു കളികൾ.",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 400,
+   "f1": 455,
+   "en": "PAZHAMPORI TO TUG OF WAR!",
+   "ml": "പഴംപൊരി മുതൽ വടംവലി വരെ!",
+   "anchors": [
+    {
+     "frame": 428,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "f0": 455,
+   "f1": 515,
+   "en": "EVERY WIN TAKES A REGION",
+   "ml": "ഓരോ ജയത്തിനും ഒരു മേഖല!",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 515,
+   "f1": 700,
+   "en": "CAN YOU WIN THE WORLD BACK?",
+   "ml": "[curious] ലോകം മുഴുവൻ തിരിച്ചുപിടിക്കാമോ? [excited] അബ്സൊല്യൂട്ട് എഴുത്തച്ഛൻ, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": [
+    {
+     "frame": 585,
+     "pause": 0,
+     "off": -0.05
+    }
+   ]
+  }
+ ]
+}
