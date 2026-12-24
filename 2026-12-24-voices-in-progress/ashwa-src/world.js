@@ -24,7 +24,7 @@ const SET = {};
   const ban = SET.banana = new THREE.Group(); ban.position.set(0.1, 0.12, -206); g.add(ban); for (let i = 0; i < 4; i++) add(ban, new THREE.SphereGeometry(0.3, 10, 6).scale(1.2, 0.18, 0.4), toon({ color: 0xffd23f }), [Math.cos(i * 1.57) * 0.26, 0, Math.sin(i * 1.57) * 0.26], [0, -i * 1.57, 0]);
   // dead end wall and the finish line
   add(g, tbox(9, 4.2, 0.6, 0.3), M.stone, [0, 2.1, -262]); add(g, tbox(9.4, 0.3, 0.9, 0.3), M.white, [0, 4.3, -262]);
-  const fin = new THREE.Group(); fin.position.set(0, 0, 30); g.add(fin); for (const s of [-1, 1]) add(fin, tbox(0.3, 5, 0.3), M.white, [s * 2.7, 2.5, 0]); const fb = mesh(new THREE.PlaneGeometry(5.4, 1.4), toon({ map: P.board([{ text: 'YOU WIN!', font: '260px "Luckiest Guy"', dy: 20 }], { w: 1500, h: 390, bg: '#c8322a', edge: '#ffd23f' }) }), { cast: false }); fb.position.set(0, 4.4, 0.18); fin.add(fb); add(fin, tbox(5.6, 1.5, 0.2), M.wood, [0, 4.4, 0]);
+  const fin = new THREE.Group(); fin.position.set(0, 0, 30); g.add(fin); for (const s of [-1, 1]) add(fin, tbox(0.3, 5, 0.3), M.white, [s * 2.7, 2.5, 0]); const fb = mesh(new THREE.PlaneGeometry(5.4, 1.4), toon({ map: P.board([{ text: 'FINISH', font: '260px "Luckiest Guy"', dy: 20 }], { w: 1500, h: 390, bg: '#c8322a', edge: '#ffd23f' }) }), { cast: false }); fb.position.set(0, 4.4, 0.18); fin.add(fb); add(fin, tbox(5.6, 1.5, 0.2), M.wood, [0, 4.4, 0]);
   for (let i = 0; i < 20; i++) add(g, tbox(0.34, 0.02, 0.5), i % 2 ? M.white : M.dark, [-3.2 + (i % 10) * 0.7 + (i > 9 ? 0.35 : 0), 0.05, 30.3 + (i > 9 ? 0.5 : 0)], null, { cast: false });
 }
 LIGHTS.gold = { az: 40, el: 34, sun: 0xffd9a0, si: 2.3, hs: 0xffe6c0, hg: 0x8a8a4a, hi: 1.1, top: 0x4a9ad8, hor: 0xffe0b0, fog: 0xffdcae, fn: 45, ff: 330, card: 0xffffff, sat: 1.14, gain: 1.0 };

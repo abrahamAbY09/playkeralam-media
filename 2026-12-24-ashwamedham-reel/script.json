@@ -1,0 +1,110 @@
+{
+ "game": "ashwamedham",
+ "topic": "ashwamedham",
+ "date": "2026-12-24",
+ "folder": "2026-12-24-ashwamedham-reel",
+ "fps": 30,
+ "sourceFrames": 903,
+ "lead": 0.06,
+ "gap": 0.3,
+ "tail": 1.9,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "chase"
+ },
+ "opener": {
+  "line": 9,
+  "fromPause": 0,
+  "frames": [
+   814,
+   896
+  ]
+ },
+ "events": {},
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 112,
+   "shot": "",
+   "en": "This horse hunts the film in your mind!",
+   "ml": "[mischievously] മനസ്സിലെ സിനിമ ഈ കുതിര ഓടിച്ചിട്ട് പിടിക്കും!",
+   "anchors": []
+  },
+  {
+   "n": 2,
+   "f0": 112,
+   "f1": 202,
+   "shot": "",
+   "en": "Think of a Malayalam film. Don't say it!",
+   "ml": "ഒരു മലയാള സിനിമ വിചാരിക്ക്. പറയല്ലേ!",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 202,
+   "f1": 281,
+   "shot": "",
+   "en": "Before 1997? No!",
+   "ml": "തൊണ്ണൂറ്റിയേഴിനു മുമ്പാണോ? അല്ല!",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 281,
+   "f1": 341,
+   "shot": "",
+   "en": "Is Mohanlal in it? Yes!",
+   "ml": "മോഹൻലാൽ ഉണ്ടോ? അതെ!",
+   "anchors": []
+  },
+  {
+   "n": 5,
+   "f0": 341,
+   "f1": 414,
+   "shot": "",
+   "en": "Not sure? Just say so!",
+   "ml": "അറിയില്ലേ? അങ്ങനെ പറഞ്ഞാലും മതി!",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 414,
+   "f1": 524,
+   "shot": "",
+   "en": "One slip? Still on track!",
+   "ml": "ഒരുത്തരം തെറ്റിയാലും, കുതിരയ്ക്ക് വഴി തെറ്റില്ല!",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 524,
+   "f1": 604,
+   "shot": "",
+   "en": "Got it... Drishyam!",
+   "ml": "[dramatically] കിട്ടിപ്പോയി... ദൃശ്യം!",
+   "anchors": []
+  },
+  {
+   "n": 8,
+   "f0": 604,
+   "f1": 730,
+   "shot": "",
+   "en": "Not caught in 30 questions? You win!",
+   "ml": "മുപ്പത് ചോദ്യത്തിൽ പിടിച്ചില്ലെങ്കിൽ, [laughs] നിങ്ങൾ ജയിച്ചു!",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 730,
+   "f1": 903,
+   "shot": "",
+   "en": "Which film will you pick?",
+   "ml": "[curious] ഏത് സിനിമ വിചാരിക്കും? [excited] അശ്വമേധം, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": []
+  }
+ ]
+}
