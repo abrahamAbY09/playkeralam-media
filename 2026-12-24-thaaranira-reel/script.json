@@ -1,0 +1,158 @@
+{
+ "game": "thaaranira",
+ "topic": "thaaranira",
+ "date": "2026-12-24",
+ "folder": "2026-12-24-thaaranira-reel",
+ "fps": 30,
+ "sourceFrames": 1129,
+ "lead": 0.06,
+ "gap": 0.3,
+ "tail": 1.9,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "playful"
+ },
+ "opener": {
+  "line": 10,
+  "fromPause": 1,
+  "frames": [
+   1040,
+   1122
+  ]
+ },
+ "events": {
+  "stamp": 90,
+  "whip": 56,
+  "count": 136,
+  "one": 178,
+  "rattle1": 266,
+  "rev1": 292,
+  "snap1": 322,
+  "laugh": 344,
+  "glide": 378,
+  "rattle2": 402,
+  "rev2": 426,
+  "snap2": 468,
+  "whip2": 480,
+  "rev3": 497,
+  "whip3": 511,
+  "rev4": 526,
+  "think": 566,
+  "thinkend": 640,
+  "flip": 642,
+  "answer": 651,
+  "type": 721,
+  "typeend": 750,
+  "wrongsp": 752,
+  "hit": 792,
+  "moon": 824,
+  "bell": 854,
+  "flip2": 878,
+  "wins": 896,
+  "spin": 1002,
+  "end": 1000
+ },
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 118,
+   "shot": "hook: empty staircase set, title board MISSING",
+   "en": "The stars are here. The film is MISSING!",
+   "ml": "[dramatically] താരങ്ങളൊക്കെ എത്തി. പക്ഷേ സിനിമ കാണാനില്ല!",
+   "anchors": []
+  },
+  {
+   "n": 2,
+   "f0": 118,
+   "f1": 211,
+   "shot": "crane up the ten steps, ten chairs",
+   "en": "Up to 10 names. Just ONE film!",
+   "ml": "പരമാവധി പത്ത് പേര്, ഒരൊറ്റ പടം!",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 211,
+   "f1": 318,
+   "shot": "chair 1 spins: JAYARAM",
+   "en": "First, just one name: Jayaram!",
+   "ml": "[curious] ആദ്യം ഒരു പേര് മാത്രം: ജയറാം!",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 318,
+   "f1": 456,
+   "shot": "clap X, chair 2 spins: SITHARA",
+   "en": "Wrong guess? Next name: Sithara!",
+   "ml": "തെറ്റിയോ? [laughs] അടുത്ത പേര് തെളിയും: സിതാര!",
+   "anchors": []
+  },
+  {
+   "n": 5,
+   "f0": 456,
+   "f1": 554,
+   "shot": "clap X, chairs 3 and 4 spin",
+   "en": "Wrong again? Urvashi! Innocent!",
+   "ml": "പിന്നേം തെറ്റിയോ? ഉർവശി! ഇന്നസെന്റ്!",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 554,
+   "f1": 642,
+   "shot": "thinking window",
+   "en": "Got it now?",
+   "ml": "[whispers] ഇപ്പോൾ കിട്ടിയോ?",
+   "anchors": [],
+   "gap": 1.9
+  },
+  {
+   "n": 7,
+   "f0": 642,
+   "f1": 716,
+   "shot": "title board flips, rainbow",
+   "en": "Mazhavil Kavadi! 1989",
+   "ml": "[excited] മഴവിൽക്കാവടി!",
+   "anchors": [],
+   "gap": 1.1
+  },
+  {
+   "n": 8,
+   "f0": 716,
+   "f1": 824,
+   "shot": "kiridam types, KIREEDAM lands",
+   "en": "Bad spelling? You still get it!",
+   "ml": "സ്പെല്ലിങ് തെറ്റിയാലോ? സാരമില്ല, സിനിമ കിട്ടും!",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 824,
+   "f1": 942,
+   "shot": "moon clock strikes 12, chairs reset",
+   "en": "New film every midnight. Same for everyone!",
+   "ml": "എന്നും അർദ്ധരാത്രി പുതിയ പടം, എല്ലാവർക്കും ഒന്നുതന്നെ!",
+   "anchors": []
+  },
+  {
+   "n": 10,
+   "f0": 942,
+   "f1": 1129,
+   "shot": "end card",
+   "en": "How many names do YOU need?",
+   "ml": "[curious] എത്ര പേര് വേണ്ടിവരും നിങ്ങൾക്ക്? [excited] താരനിര, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": []
+  }
+ ],
+ "puzzle": {
+  "n": 91,
+  "title": "Mazhavil Kavadi",
+  "year": 1989,
+  "note": "puzzle of 23 Dec 2026, already over; the reel never says 'yesterday', so it can go out on any later day"
+ }
+}

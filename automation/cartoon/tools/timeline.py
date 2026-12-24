@@ -4,7 +4,7 @@
 
 story.js draws source frames 0..sourceFrames-1 (a silent cut planned at 30 fps). Each line owns the source range
 [f0, f1): that range is stretched or squeezed so the line fits, with `lead` s before the first word, `gap` s after
-the last (and `tail` s after the final line, the end-card hold). Inner anchors pin a source frame to the moment a
+the last (and `tail` s after the final line, the end-card hold); a line's own "gap" overrides it (a thinking beat). Inner anchors pin a source frame to the moment a
 word starts, so an action lands with its word:
     "anchors": [{"frame": 560, "pause": 1, "off": -0.06}]   # frame 560 lands where the line's 2nd pause ends
     "anchors": [{"frame": 1170, "at": 0.62}]                # ... or at 0.62 s into the line's clip
@@ -30,7 +30,7 @@ for i, l in enumerate(lines):
     p = P[l["n"]]
     speech = p["off"] - p["on"]
     last = i == len(lines) - 1
-    dur = LEAD + speech + (TAIL if last else GAP)
+    dur = LEAD + speech + (TAIL if last else l.get("gap", GAP))
     out_lines.append({"n": l["n"], "at": round(t + LEAD - p["on"], 3), "speech_on": round(t + LEAD, 3),
                       "speech_off": round(t + LEAD + speech, 3)})
     keys.append((t, l["f0"]))
