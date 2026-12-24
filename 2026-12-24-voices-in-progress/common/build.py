@@ -9,3 +9,5 @@ if (R/'src/mapdata.js').exists(): shutil.copy(R/'src/mapdata.js',R/'web/mapdata.
 for f in ('render.mjs','package.json'): shutil.copy(C/f,R/f)
 nm=R/'node_modules'
 if not nm.exists(): nm.symlink_to((C.parent/'thaaranira-reel/node_modules').resolve())
+
+if (R/'src/extra').exists(): shutil.copytree(R/'src/extra',R/'web/extra',dirs_exist_ok=True)

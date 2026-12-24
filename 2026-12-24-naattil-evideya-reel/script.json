@@ -1,0 +1,119 @@
+{
+ "game": "naattil-evideya",
+ "topic": "naattil-evideya",
+ "date": "2026-12-24",
+ "folder": "2026-12-24-naattil-evideya-reel",
+ "fps": 30,
+ "sourceFrames": 1057,
+ "lead": 0.06,
+ "gap": 0.3,
+ "tail": 1.9,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "festive"
+ },
+ "opener": {
+  "line": 10,
+  "fromPause": 0,
+  "frames": [
+   968,
+   1050
+  ]
+ },
+ "events": {},
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 138,
+   "shot": "",
+   "en": "Where in Kerala? Every Malayali's first question!",
+   "ml": "[curious] നാട്ടിൽ എവിടെയാ? [laughs] മലയാളിയുടെ ആദ്യത്തെ ചോദ്യം!",
+   "anchors": []
+  },
+  {
+   "n": 2,
+   "f0": 138,
+   "f1": 220,
+   "shot": "",
+   "en": "Now the answer is a lamp!",
+   "ml": "ഇനി അതിനുത്തരം ഒരു വിളക്ക്!",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 220,
+   "f1": 322,
+   "shot": "",
+   "en": "Find your place on the map. Tap it!",
+   "ml": "മാപ്പിൽ സ്വന്തം നാട് കണ്ടുപിടിച്ച്, ഒന്ന് തൊട്ടോ!",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 322,
+   "f1": 401,
+   "shot": "",
+   "en": "See? Your lamp is lit!",
+   "ml": "[excited] കണ്ടോ, നിങ്ങളുടെ വിളക്ക് തെളിഞ്ഞു!",
+   "anchors": []
+  },
+  {
+   "n": 5,
+   "f0": 401,
+   "f1": 503,
+   "shot": "",
+   "en": "One lamp each. It can't be moved!",
+   "ml": "ഒരാൾക്ക് ഒരു വിളക്ക്. പിന്നെ മാറ്റാൻ പറ്റില്ല!",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 503,
+   "f1": 580,
+   "shot": "",
+   "en": "No name. Just your place!",
+   "ml": "പേര് വേണ്ട. നാട് മാത്രം മതി!",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 580,
+   "f1": 673,
+   "shot": "",
+   "en": "In Dubai? Light it back home!",
+   "ml": "ദുബായിലാണോ? എന്നാലും നാട്ടിൽ കൊളുത്താം!",
+   "anchors": []
+  },
+  {
+   "n": 8,
+   "f0": 673,
+   "f1": 797,
+   "shot": "",
+   "en": "Now, vallam kali! Every lamp is a rower!",
+   "ml": "[dramatically] ഇനി വള്ളംകളി! ഓരോ വിളക്കും ഓരോ തുഴക്കാരൻ!",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 797,
+   "f1": 868,
+   "shot": "",
+   "en": "The district with the most lamps leads!",
+   "ml": "കൂടുതൽ വിളക്കുള്ള ജില്ല മുന്നിൽ!",
+   "anchors": []
+  },
+  {
+   "n": 10,
+   "f0": 868,
+   "f1": 1057,
+   "shot": "",
+   "en": "Will your district win?",
+   "ml": "[curious] നിങ്ങളുടെ ജില്ല ജയിക്കുമോ? [excited] നാട്ടിൽ എവിടെയാ, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": []
+  }
+ ]
+}

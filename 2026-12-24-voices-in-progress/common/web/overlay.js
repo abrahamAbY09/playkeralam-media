@@ -107,7 +107,7 @@ function endCard(g, f, t, c) {
   item(4, s => { g.translate(540, 610); g.scale(s, s); text(g, c.ml, 0, 0, 118, '#ffffff', { font: 'Baloo Chettan 2', weight: 800, stroke: 22 }); });
   item(8, s => { g.translate(540, 730); g.scale(s, s); text(g, c.tag, 0, 0, 58, '#ffffff', { stroke: 11 }); });
   item(14, s => { g.translate(540, 900); g.scale(s, s); rr(g, -420, -86, 840, 172, 86); g.fillStyle = c.col; g.fill(); g.lineWidth = 10; g.strokeStyle = PLUM; g.stroke();
-    text(g, 'PLAY FREE', 0, -34, 54, '#ffd23f', { stroke: 10 }); text(g, 'playkeralam.com', 0, 30, 84, '#ffffff', { font: 'Baloo Chettan 2', weight: 800, stroke: 14, maxW: 760 }); });
+    text(g, c.pill || 'PLAY FREE', 0, -34, 54, '#ffd23f', { stroke: 10 }); text(g, 'playkeralam.com', 0, 30, 84, '#ffffff', { font: 'Baloo Chettan 2', weight: 800, stroke: 14, maxW: 760 }); });
   item(22, s => { g.translate(540, 1060); g.scale(s, s); text(g, c.foot, 0, 0, 50, '#ffffff', { stroke: 9 }); });
 }
 export function drawOverlay(g, f, ov, api) {
