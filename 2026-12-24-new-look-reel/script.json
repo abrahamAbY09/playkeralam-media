@@ -1,0 +1,119 @@
+{
+ "game": "new-look",
+ "topic": "new-look",
+ "date": "2026-12-24",
+ "folder": "2026-12-24-new-look-reel",
+ "fps": 30,
+ "sourceFrames": 994,
+ "lead": 0.06,
+ "gap": 0.3,
+ "tail": 1.9,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "festive"
+ },
+ "opener": {
+  "line": 10,
+  "fromPause": 0,
+  "frames": [
+   889,
+   987
+  ]
+ },
+ "events": {},
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 85,
+   "shot": "",
+   "en": "Came to play? Sit, the leaf is laid!",
+   "ml": "[curious] കളിക്കാൻ വന്നതാണോ? [excited] ഇരിക്ക്, ഇലയിട്ടു!",
+   "anchors": []
+  },
+  {
+   "n": 2,
+   "f0": 85,
+   "f1": 170,
+   "shot": "",
+   "en": "Play Keralam is now a sadya!",
+   "ml": "പ്ലേകേരളം ഇപ്പോൾ ഒരു സദ്യയാണ്!",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 170,
+   "f1": 244,
+   "shot": "",
+   "en": "Every game is a dish!",
+   "ml": "ഓരോ കളിയും ഓരോ വിഭവം!",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 244,
+   "f1": 328,
+   "shot": "",
+   "en": "Rice in the middle: that's Vaakku!",
+   "ml": "നടുക്ക് ചോറ്. അത് വാക്ക്!",
+   "anchors": []
+  },
+  {
+   "n": 5,
+   "f0": 328,
+   "f1": 439,
+   "shot": "",
+   "en": "The star, pappadam: that's Thaaranira!",
+   "ml": "സദ്യയിലെ താരം പപ്പടം. അത് താരനിര!",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 439,
+   "f1": 505,
+   "shot": "",
+   "en": "Want rasam? That's Katha!",
+   "ml": "രസം വേണോ? കഥയുണ്ട്!",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 505,
+   "f1": 612,
+   "shot": "",
+   "en": "Everyone together, avial: that's SAT!",
+   "ml": "എല്ലാരും ഒരുമിച്ച് അവിയൽ. അത് സാറ്റ്!",
+   "anchors": []
+  },
+  {
+   "n": 8,
+   "f0": 612,
+   "f1": 711,
+   "shot": "",
+   "en": "Tap a dish, and it tells you what it is!",
+   "ml": "[mischievously] ഒന്ന് തൊട്ടുനോക്ക്, എന്താണെന്ന് പറഞ്ഞുതരും!",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 711,
+   "f1": 789,
+   "shot": "",
+   "en": "14 games. All free!",
+   "ml": "പതിനാല് കളി. എല്ലാം ഫ്രീ!",
+   "anchors": []
+  },
+  {
+   "n": 10,
+   "f0": 789,
+   "f1": 994,
+   "shot": "",
+   "en": "What will you have first?",
+   "ml": "[curious] ആദ്യം ഏതാ വേണ്ടത്? [excited] മലയാളിയുടെ കളിസദ്യ, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": []
+  }
+ ]
+}

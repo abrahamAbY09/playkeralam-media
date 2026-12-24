@@ -1,0 +1,17 @@
+import sys; sys.path.insert(0,'../common'); from snd import *
+T,N,v,s,F,W=setup('.')
+e=W[9][3]; laid=W[0][3]; sad=W[1][3]; vk=W[3][3]; pap=W[4][2]; th=W[4][4]; ka=W[5][2]; avi=W[6][2]; sat=W[6][4]; tap=W[7][1]; tell=W[7][2]; free=W[8][3]
+m=groove(N,T,drop=F[1],end=e,mood='festive',light=[(F[3],F[4]),(F[5],F[6])],riser=(F[0]+.3,laid))
+put(s,rattle(60,laid),.15,.8); put(s,whoosh(.7,250,1800),laid-.5,1); put(s,thud(),laid+.2,.9)
+put(s,chime((1046,1318,1568,2093),.08),sad,.9); put(s,crowd(1.6),sad,1.2)
+for i in range(14): t=F[2]+(4+i*3.1+8)/30; put(s,thud(),t,.55); put(s,ding(1046*2**((i%12)/12)),t+.05,.35)
+put(s,boing(),F[3]+.15,.6); put(s,chime((1318,1760),.08),vk,.9)
+put(s,whoosh(.35),pap-.2,.8); put(s,boing(),pap,.8); put(s,chime((1046,1318,1568,2093,2637),.06),th,1); put(s,crowd(1.2),th,1.2)
+put(s,hiss(1.4),F[5]+.1,.5); put(s,chime((1318,1760),.08),ka,.9)
+for i in range(9): put(s,pop(),avi+i*.13,.7)
+put(s,chime((1046,1568),.08),sat,.9); put(s,crowd(1.1),sat,1.1)
+put(s,whoosh(.3),tap-.2,.6); put(s,click(),tap+.13,1.4); put(s,whoosh(.45,500,2600),tell-.35,.9); put(s,ding(1760),tell+.1,.7)
+for i in range(14): put(s,tick(),F[8]+i*.045,.9)
+put(s,chime((1046,1318,1568,2093,2637),.06),free,1); put(s,crowd(1.2),free,1.2)
+put(s,whoosh(.6),e-.25,.7); put(s,chime((1046,1318,1568,2093),.09),e+.1,.9); put(s,crowd(2.5),e,.9)
+write_stems('.',v,m,s)

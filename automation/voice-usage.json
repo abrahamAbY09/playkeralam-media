@@ -3166,6 +3166,21 @@
    "flow": "50KvsfchnorJPLr0r1rz",
    "gen": "YqIOzuAVMjzUznZ6a2HM",
    "seconds": 2.51
+  },
+  {
+   "date": "2026-12-24",
+   "reelDate": "2026-12-24",
+   "folder": "",
+   "speaker": "sunaina",
+   "voiceId": "8VTILyp3oibFrXwPpZJQ",
+   "model": "eleven_v4",
+   "chars": 82,
+   "key": "69106a044c4b7f9675a4",
+   "prompt": "[curious] ആദ്യം ഏതാ വേണ്ടത്? [excited] മലയാളിയുടെ കളിസദ്യ, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "status": "stored",
+   "flow": "50KvsfchnorJPLr0r1rz",
+   "gen": "XBR9q58ythlCqhk9reZ7",
+   "seconds": 5.33
   }
  ]
 }
