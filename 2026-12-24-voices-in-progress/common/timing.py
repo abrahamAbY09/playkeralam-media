@@ -14,6 +14,11 @@ for i,l in enumerate(S['lines']):
     t+=.06+p['off']-p['on']+(S['tail'] if last else l.get('gap',S['gap']))
 N=round(t*30)
 for i,l in enumerate(S['lines']): l['f0']=F[i]; l['f1']=F[i+1] if i+1<len(F) else N
+# opener: start at the pause just before the game's name (the words after the last audio tag)
+k=str(S['lines'][-1]['n'])
+if k in P and k in Wd:
+    nm=[w['start'] for i,w in enumerate(Wd[k]) if any(x['text']=='[excited]' for x in Wd[k][:i]) and w['text'].strip() and not w['text'].startswith('[')][0]
+    d=[abs(p[1]-nm) for p in P[k]['pauses']]; i=d.index(min(d)); S['opener']['fromPause']=i; print('opener pause',i,'off by',round(d[i],2),'s')
 S['sourceFrames']=N; S['opener']['frames']=[N-89,N-7]
 json.dump(S,open(R/'script.json','w'),ensure_ascii=False,indent=1); (R/'work').mkdir(exist_ok=True)
 json.dump({'F':F,'W':W,'E':E,'N':N},open(R/'work/timing.json','w'))
