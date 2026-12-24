@@ -1,0 +1,1 @@
+cd "$(dirname "$0")/.."; python3 common/build.py $1; cd $1; for f in web/*.js; do node --input-type=module --check < $f 2>&1 | head -5; done; rm -rf stills; node render.mjs stills "$2" 2>&1 | grep -i "pageerror\|TimeoutError\|shader\|DONE" | head -6; [ -e stills/f*.jpg ] 2>/dev/null; ls stills | wc -l; python3 ../../../cartoon/tools/sheet.py stills stills.jpg 2>&1 | tail -1
