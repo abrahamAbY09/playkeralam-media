@@ -1,0 +1,106 @@
+{
+ "game": "antakshari",
+ "topic": "antakshari",
+ "date": "2026-12-24",
+ "folder": "2026-12-24-antakshari-reel",
+ "fps": 30,
+ "sourceFrames": 1000,
+ "lead": 0.06,
+ "gap": 0.3,
+ "tail": 1.9,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "festive"
+ },
+ "opener": {
+  "line": 9,
+  "fromPause": 1
+ },
+ "events": {},
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 100,
+   "shot": "",
+   "en": "Losing at Antakshari? Get on!",
+   "ml": "[dramatically] അന്താക്ഷരിയിൽ തോൽക്കാറായോ? വേഗം കയറിക്കോ!",
+   "anchors": []
+  },
+  {
+   "n": 2,
+   "f0": 100,
+   "f1": 200,
+   "shot": "",
+   "en": "They said Minnal Murali? Type it!",
+   "ml": "അവർ മിന്നൽ മുരളി പറഞ്ഞോ? അതങ്ങ് ടൈപ്പ് ചെയ്യൂ!",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 200,
+   "f1": 300,
+   "shot": "",
+   "en": "Last letter I! 184 films ready!",
+   "ml": "[excited] അവസാനം ഐ! നൂറ്റി എൺപത്തിനാല് പടങ്ങൾ റെഡി!",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 300,
+   "f1": 400,
+   "shot": "",
+   "en": "Best-known films come first!",
+   "ml": "അറിയാവുന്ന പടങ്ങൾ ആദ്യം വരും!",
+   "anchors": []
+  },
+  {
+   "n": 5,
+   "f0": 400,
+   "f1": 500,
+   "shot": "",
+   "en": "Old or new? Pick the years!",
+   "ml": "പഴയതോ പുതിയതോ? വർഷവും തിരഞ്ഞെടുക്കാം!",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 500,
+   "f1": 600,
+   "shot": "",
+   "en": "Already said? It won't come again!",
+   "ml": "ഒരിക്കൽ പറഞ്ഞ പടം പിന്നെ വരില്ല!",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 600,
+   "f1": 700,
+   "shot": "",
+   "en": "Want to trap them? Say Ishq!",
+   "ml": "[mischievously] എതിരാളിയെ കുടുക്കണോ? ഇഷ്ക് പറ!",
+   "anchors": []
+  },
+  {
+   "n": 8,
+   "f0": 700,
+   "f1": 800,
+   "shot": "",
+   "en": "Q! Only six films!",
+   "ml": "[laughs] ക്യൂവിൽ തുടങ്ങുന്നത് ആകെ ആറ് പടം!",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 800,
+   "f1": 900,
+   "shot": "",
+   "en": "Who will you beat?",
+   "ml": "[curious] ആരെ തോൽപ്പിക്കണം? [excited] അന്താക്ഷരി, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": []
+  }
+ ]
+}

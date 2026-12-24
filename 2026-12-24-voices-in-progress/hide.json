@@ -1,0 +1,106 @@
+{
+ "game": "hide",
+ "topic": "hide",
+ "date": "2026-12-24",
+ "folder": "2026-12-24-hide-and-seek-reel",
+ "fps": 30,
+ "sourceFrames": 1000,
+ "lead": 0.06,
+ "gap": 0.3,
+ "tail": 1.9,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "mystery"
+ },
+ "opener": {
+  "line": 9,
+  "fromPause": 1
+ },
+ "events": {},
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 100,
+   "shot": "",
+   "en": "Shh... I hid the gold bangle!",
+   "ml": "[whispers] ശ്ശ്... അമ്മേടെ സ്വർണ്ണവള ഞാൻ ഒളിപ്പിച്ചു!",
+   "anchors": []
+  },
+  {
+   "n": 2,
+   "f0": 100,
+   "f1": 200,
+   "shot": "",
+   "en": "One minute. Hide it anywhere!",
+   "ml": "ഒരു മിനിറ്റ്. ഈ വീട്ടിൽ എവിടെ വേണേലും ഒളിപ്പിക്കാം!",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 200,
+   "f1": 300,
+   "shot": "",
+   "en": "Almirah? Under the cot? Paddy sacks?",
+   "ml": "അലമാരയിലോ? കട്ടിലിനടിയിലോ? [laughs] നെൽച്ചാക്കിനിടയിലോ?",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 300,
+   "f1": 400,
+   "shot": "",
+   "en": "200 things. Open, push, throw!",
+   "ml": "ഇരുന്നൂറോളം സാധനങ്ങൾ. തുറക്കാം, തള്ളാം, എറിയാം!",
+   "anchors": []
+  },
+  {
+   "n": 5,
+   "f0": 400,
+   "f1": 500,
+   "shot": "",
+   "en": "Now two minutes. Find theirs!",
+   "ml": "[dramatically] ഇനി രണ്ട് മിനിറ്റ്! അവരുടേത് കണ്ടുപിടിക്ക്!",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 500,
+   "f1": 600,
+   "shot": "",
+   "en": "At night? Even harder!",
+   "ml": "രാത്രിയിലാണേൽ, ഇതിലും പാടാ!",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 600,
+   "f1": 700,
+   "shot": "",
+   "en": "Play the bot, or a friend online!",
+   "ml": "ബോട്ടിനോട് കളിക്കാം, കൂട്ടുകാരോട് ഓൺലൈനായും!",
+   "anchors": []
+  },
+  {
+   "n": 8,
+   "f0": 700,
+   "f1": 800,
+   "shot": "",
+   "en": "First to find it wins!",
+   "ml": "[excited] ആദ്യം കണ്ടുപിടിക്കുന്നയാൾ ജയിക്കും!",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 800,
+   "f1": 900,
+   "shot": "",
+   "en": "Where would you hide it?",
+   "ml": "[curious] നീ എവിടെ ഒളിപ്പിക്കും? [excited] ഒളിച്ചുകളി, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": []
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "game": "kerala-guesser",
+ "topic": "kerala-guesser",
+ "date": "2026-12-24",
+ "folder": "2026-12-24-kerala-guesser-reel",
+ "fps": 30,
+ "sourceFrames": 1000,
+ "lead": 0.06,
+ "gap": 0.3,
+ "tail": 1.9,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "playful"
+ },
+ "opener": {
+  "line": 10,
+  "fromPause": 1
+ },
+ "events": {},
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 100,
+   "shot": "",
+   "en": "Malayali? Then where's Konni?",
+   "ml": "[mischievously] മലയാളിയല്ലേ? എന്നാ പറ, കോന്നി എവിടെയാ?",
+   "anchors": []
+  },
+  {
+   "n": 2,
+   "f0": 100,
+   "f1": 200,
+   "shot": "",
+   "en": "No names on the map. Drop your pin!",
+   "ml": "മാപ്പിൽ ഒരു പേരുമില്ല. പിൻ കുത്തിക്കോ!",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 200,
+   "f1": 300,
+   "shot": "",
+   "en": "Oops, a bit off!",
+   "ml": "[laughs] അയ്യോ, കുറച്ച് മാറിപ്പോയി!",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 300,
+   "f1": 400,
+   "shot": "",
+   "en": "The closer you are, the more points!",
+   "ml": "എത്ര അടുത്താണോ, അത്രയും പോയിന്റ്!",
+   "anchors": []
+  },
+  {
+   "n": 5,
+   "f0": 400,
+   "f1": 500,
+   "shot": "",
+   "en": "Right inside? A full hundred!",
+   "ml": "കൃത്യം ഉള്ളിലാണേൽ, [excited] നൂറിൽ നൂറ്!",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 500,
+   "f1": 600,
+   "shot": "",
+   "en": "Easy: 14 districts.",
+   "ml": "ഈസി വേണേൽ പതിനാല് ജില്ല.",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 600,
+   "f1": 700,
+   "shot": "",
+   "en": "Medium: 140 constituencies.",
+   "ml": "പിന്നെ നൂറ്റിനാൽപ്പത് മണ്ഡലം.",
+   "anchors": []
+  },
+  {
+   "n": 8,
+   "f0": 700,
+   "f1": 800,
+   "shot": "",
+   "en": "Hard? 1,034 local bodies!",
+   "ml": "[dramatically] ഹാർഡ് ആണേൽ, ആയിരത്തി മുപ്പത്തിനാല് തദ്ദേശസ്ഥാപനങ്ങൾ!",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 800,
+   "f1": 900,
+   "shot": "",
+   "en": "Ten places. 1,000 points!",
+   "ml": "പത്ത് സ്ഥലം, ആയിരം പോയിന്റ്!",
+   "anchors": []
+  },
+  {
+   "n": 10,
+   "f0": 900,
+   "f1": 1000,
+   "shot": "",
+   "en": "How many will you get?",
+   "ml": "[curious] നിങ്ങൾക്ക് എത്ര കിട്ടും? [excited] കേരള ഗെസ്സർ, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": []
+  }
+ ]
+}

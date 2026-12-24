@@ -1,0 +1,106 @@
+{
+ "game": "katha",
+ "topic": "katha",
+ "date": "2026-12-24",
+ "folder": "2026-12-24-katha-reel",
+ "fps": 30,
+ "sourceFrames": 1000,
+ "lead": 0.06,
+ "gap": 0.3,
+ "tail": 1.9,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "mystery"
+ },
+ "opener": {
+  "line": 9,
+  "fromPause": 1
+ },
+ "events": {},
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 100,
+   "shot": "",
+   "en": "This story is hiding a name...",
+   "ml": "[whispers] ഈ കഥയിൽ ഒരു സിനിമ ഒളിച്ചിരിപ്പുണ്ട്...",
+   "anchors": []
+  },
+  {
+   "n": 2,
+   "f0": 100,
+   "f1": 200,
+   "shot": "",
+   "en": "An old bungalow. A forbidden room.",
+   "ml": "ഒരു പഴയ ബംഗ്ലാവ്. തുറക്കരുതാത്ത ഒരു മുറി.",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 200,
+   "f1": 300,
+   "shot": "",
+   "en": "Someone opened it! A vengeful dancer's spirit!",
+   "ml": "[dramatically] ആരോ അത് തുറന്നു! പ്രതികാരവുമായി ഒരു നർത്തകിയുടെ ആത്മാവ്!",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 300,
+   "f1": 400,
+   "shot": "",
+   "en": "Which film?",
+   "ml": "[curious] സിനിമ ഏതാ?",
+   "anchors": []
+  },
+  {
+   "n": 5,
+   "f0": 400,
+   "f1": 500,
+   "shot": "",
+   "en": "Wrong? Clue: year and genre!",
+   "ml": "തെറ്റിയാൽ ക്ലൂ കിട്ടും: വർഷവും ജോണറും!",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 500,
+   "f1": 600,
+   "shot": "",
+   "en": "Wrong again? Director and top star!",
+   "ml": "പിന്നേം തെറ്റിയാൽ, സംവിധായകനും പ്രധാന താരവും!",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 600,
+   "f1": 700,
+   "shot": "",
+   "en": "Manichitrathazhu!",
+   "ml": "[excited] മണിച്ചിത്രത്താഴ്!",
+   "anchors": []
+  },
+  {
+   "n": 8,
+   "f0": 700,
+   "f1": 800,
+   "shot": "",
+   "en": "Ten stories a day. Easy, then tough!",
+   "ml": "ദിവസവും പത്ത് കഥ. തുടക്കം ഈസി, ഒടുക്കം കട്ടി!",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 800,
+   "f1": 900,
+   "shot": "",
+   "en": "How many out of ten?",
+   "ml": "[curious] പത്തിൽ എത്ര കിട്ടും? [excited] കഥ, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": []
+  }
+ ]
+}
