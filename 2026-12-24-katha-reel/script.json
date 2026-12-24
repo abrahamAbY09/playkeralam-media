@@ -1,0 +1,112 @@
+{
+ "game": "katha",
+ "topic": "katha",
+ "date": "2026-12-24",
+ "folder": "2026-12-24-katha-reel",
+ "fps": 30,
+ "sourceFrames": 1046,
+ "lead": 0.06,
+ "gap": 0.3,
+ "tail": 1.9,
+ "voice": {
+  "speaker": "sunaina",
+  "provider": "eleven"
+ },
+ "music": {
+  "mood": "mystery"
+ },
+ "opener": {
+  "line": 9,
+  "fromPause": 1,
+  "frames": [
+   957,
+   1039
+  ]
+ },
+ "events": {},
+ "lines": [
+  {
+   "n": 1,
+   "f0": 0,
+   "f1": 82,
+   "shot": "",
+   "en": "This story is hiding a name...",
+   "ml": "[whispers] ഈ കഥയിൽ ഒരു സിനിമ ഒളിച്ചിരിപ്പുണ്ട്...",
+   "anchors": []
+  },
+  {
+   "n": 2,
+   "f0": 82,
+   "f1": 193,
+   "shot": "",
+   "en": "An old bungalow. A forbidden room.",
+   "ml": "ഒരു പഴയ ബംഗ്ലാവ്. തുറക്കരുതാത്ത ഒരു മുറി.",
+   "anchors": []
+  },
+  {
+   "n": 3,
+   "f0": 193,
+   "f1": 337,
+   "shot": "",
+   "en": "Someone opened it! A vengeful dancer's spirit!",
+   "ml": "[dramatically] ആരോ അത് തുറന്നു! പ്രതികാരവുമായി ഒരു നർത്തകിയുടെ ആത്മാവ്!",
+   "anchors": []
+  },
+  {
+   "n": 4,
+   "f0": 337,
+   "f1": 426,
+   "shot": "",
+   "en": "Which film?",
+   "ml": "[curious] സിനിമ ഏതാ?",
+   "anchors": [],
+   "gap": 2.1
+  },
+  {
+   "n": 5,
+   "f0": 426,
+   "f1": 535,
+   "shot": "",
+   "en": "Wrong? Clue: year and genre!",
+   "ml": "തെറ്റിയാൽ ക്ലൂ കിട്ടും: വർഷവും ജോണറും!",
+   "anchors": []
+  },
+  {
+   "n": 6,
+   "f0": 535,
+   "f1": 658,
+   "shot": "",
+   "en": "Wrong again? Director and top star!",
+   "ml": "പിന്നേം തെറ്റിയാൽ, സംവിധായകനും പ്രധാന താരവും!",
+   "anchors": []
+  },
+  {
+   "n": 7,
+   "f0": 658,
+   "f1": 733,
+   "shot": "",
+   "en": "Manichitrathazhu!",
+   "ml": "[excited] മണിച്ചിത്രത്താഴ്!",
+   "anchors": [],
+   "gap": 1.2
+  },
+  {
+   "n": 8,
+   "f0": 733,
+   "f1": 869,
+   "shot": "",
+   "en": "Ten stories a day. Easy, then tough!",
+   "ml": "ദിവസവും പത്ത് കഥ. തുടക്കം ഈസി, ഒടുക്കം കട്ടി!",
+   "anchors": []
+  },
+  {
+   "n": 9,
+   "f0": 869,
+   "f1": 1046,
+   "shot": "",
+   "en": "How many out of ten?",
+   "ml": "[curious] പത്തിൽ എത്ര കിട്ടും? [excited] കഥ, പ്ലേകേരളം ഡോട്ട് കോമിൽ!",
+   "anchors": []
+  }
+ ]
+}
