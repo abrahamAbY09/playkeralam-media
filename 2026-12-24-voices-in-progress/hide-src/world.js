@@ -33,7 +33,7 @@ const SET = {};
   const SW = SET.swing = new THREE.Group(); SW.position.set(-10.6, 7.8, -1.6); g.add(SW); for (const x of [-1.5, 1.5]) for (const z of [-0.4, 0.4]) add(SW, tbox(0.07, 6.4, 0.07), brass, [x, -3.2, z]); add(SW, tbox(3.6, 0.2, 1.3), teak, [0, -6.4, 0]);
   for (const x of [-13.2, -8.0]) { add(g, new THREE.CylinderGeometry(0.28, 0.34, 7.4, 16), dteak, [x, 4.1, -1.6]); add(g, new THREE.CylinderGeometry(0.55, 0.62, 0.5, 16), M.conc, [x, 0.25, -1.6]); }
   // the other side's treasure: the TV remote
-  const RM = SET.remote = new THREE.Group(); g.add(RM); add(RM, tbox(0.34, 0.95, 0.16), toon({ color: 0x2a2a38 }), [0, 0, 0]); for (let i = 0; i < 9; i++) add(RM, tbox(0.07, 0.07, 0.05), toon({ color: i ? 0xf4f1ea : 0xff3b2e }), [-0.09 + (i % 3) * 0.09, 0.28 - Math.floor(i / 3) * 0.15, 0.09], null, { cast: false });
+  const RM = SET.remote = new THREE.Group(); g.add(RM); add(RM, tbox(0.4, 0.95, 0.16), toon({ color: 0x4a5a86 }), [0, 0, 0]); for (let i = 0; i < 9; i++) add(RM, tbox(0.07, 0.07, 0.05), toon({ color: i ? 0xf4f1ea : 0xff3b2e }), [-0.09 + (i % 3) * 0.09, 0.28 - Math.floor(i / 3) * 0.15, 0.09], null, { cast: false });
 }
 LIGHTS.hall = { az: 24, el: 50, sun: 0xffecc8, si: 1.9, hs: 0xfff0d8, hg: 0xa86a4a, hi: 1.15, top: 0x7fb8e8, hor: 0xffe8c0, fog: 0xf0e0c0, fn: 60, ff: 300, card: 0xffffff, sat: 1.1, gain: 1.0 };
 LIGHTS.hallN = { az: -30, el: 40, sun: 0x8c9cff, si: 0.55, hs: 0x5a68c0, hg: 0x2a2040, hi: 0.62, top: 0x101a4c, hor: 0x2a2a5a, fog: 0x1c2050, fn: 40, ff: 200, card: 0x9aa4e0, sat: 1.1, gain: 1.0 };
