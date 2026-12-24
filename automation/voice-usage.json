@@ -2596,6 +2596,36 @@
    "flow": "50KvsfchnorJPLr0r1rz",
    "gen": "TC5FhRiyj7opCuQANhKQ",
    "seconds": 2.35
+  },
+  {
+   "date": "2026-12-24",
+   "reelDate": "2026-12-24",
+   "folder": "",
+   "speaker": "sunaina",
+   "voiceId": "8VTILyp3oibFrXwPpZJQ",
+   "model": "eleven_v4",
+   "chars": 19,
+   "key": "b40a250ad6eb77cb6eef",
+   "prompt": "മോഹൻലാൽ ഉണ്ടോ? അതെ!",
+   "status": "stored",
+   "flow": "50KvsfchnorJPLr0r1rz",
+   "gen": "x3iG8R6x3cXdBzxH2ljt",
+   "seconds": 1.88
+  },
+  {
+   "date": "2026-12-24",
+   "reelDate": "2026-12-24",
+   "folder": "",
+   "speaker": "sunaina",
+   "voiceId": "8VTILyp3oibFrXwPpZJQ",
+   "model": "eleven_v4",
+   "chars": 48,
+   "key": "6860c6aa3050873eccdd",
+   "prompt": "ഒരുത്തരം തെറ്റിയാലും, കുതിരയ്ക്ക് വഴി തെറ്റില്ല!",
+   "status": "stored",
+   "flow": "50KvsfchnorJPLr0r1rz",
+   "gen": "Ux20SNnQC9h7ltWKlzaM",
+   "seconds": 3.47
   }
  ]
 }
